@@ -1,5 +1,5 @@
 # 由 fetch_validate.py 自动生成 —— 节点经过内核真实握手验证
-# 生成时间 2026-12-03 18:23:55  可用节点 49 个
+# 生成时间 2026-12-04 00:37:10  可用节点 54 个
 mixed-port: 7890
 allow-lan: false
 bind-address: '*'
@@ -3663,48 +3663,21 @@ rules:
 - GEOIP,CN,🎯 全球直连
 - MATCH,🐟 漏网之鱼
 proxies:
-- name: 🇹🇼 台湾3|@ripaojiedian
-  password: 2902c46c8493
+- type: anytls
+  name: 🇹🇼_TW_台湾_IPV4
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #11'
-  network: http
-  port: 44441
-  server: 192.220.47.85
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
-- name: US 🇺🇸 | @Raydikalx | 38C110
-  server: api.videobereg.cc
-  port: 443
-  type: vless
-  uuid: fac56a32-99c9-4a99-b617-2226513bc733
+  password: 0324fbc29561
   tls: true
-  udp: true
-  sni: api.videobereg.cc
-  servername: api.videobereg.cc
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_8|3.2MB/s
+  name: '🇮🇹 意大利 | ITA #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.18
+  server: 202.50.253.45
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3715,77 +3688,12 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  name: 🇮🇹IT_8|3.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.81
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_6|3.7MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
+  server: 202.50.253.18
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_9|2.5MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_3|3.7MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 6
-  server: 230f3cg.nl22.h1clayd.shop
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  tls: true
-  reality-opts:
-    public-key: EEayhttEF7IN1mW93BA8WSrHU_UFW1PfxUCwSR1j-CE
-    short-id: 318f411330b7bdfd
-  servername: 230f3cg.nl22.h1clayd.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: d82a55782c0f
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_5|3.1MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  type: ss
-  udp: true
-- name: ProxyPool | 🇺🇸 美国 | USA 5
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  udp: true
-  sni: images.ctfassets.net
-  skip-cert-verify: true
 - type: vless
   name: US美国(mibei77.com 米贝节点分享) (26)
   server: 45.92.143.2
@@ -3801,92 +3709,136 @@ proxies:
   reality-opts:
     public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
     short-id: 6fddab1e1e358290
-- type: vless
-  name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  flow: xtls-rprx-vision
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_3|3.7MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
   udp: true
-  tls: true
-  servername: glyphs.larchstatic.com
-  sni: glyphs.larchstatic.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  _src: ZYFXS/资源分享师
-- type: vless
-  name: 🇹🇼_台湾_youtube@资源分享师_62
-  server: free.fugui.lol
-  port: 19482
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: swdist.apple.com
-  sni: swdist.apple.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  _src: ZYFXS/资源分享师
-- name: 🇪🇸 西班牙 | ESP
-  server: 196.242.3.9
+- name: 🇳🇱 荷兰 | NLD 3
+  server: 196.196.148.225
   port: 443
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   tls: true
   reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 4
-  server: 188.225.38.82
-  port: 443
-  type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  tls: true
-  servername: origin.dgmasterai.org
+    public-key: rC0P9Nemb56CF3CeqfpFGtKWsHBiv4d_60oYXlMRUTI
+    short-id: 3b000ab2b01eaa42
+  servername: e6d5a0g.nl10.h1clayd.click
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: rpc.v2.ObjectService
+    grpc-service-name: 2b7274e5a1b6
   udp: true
-- name: 🇩🇪 德国 | DEU 3
-  server: 13.141.36.22
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_9|2.5MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss
+  udp: true
+- name: '🇳🇱 荷兰 | NLD #2'
+  server: 185.134.203.106
   port: 443
   type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-  servername: 6ff5f9t.fi7.h1clayd.click
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: api.vk.me
   client-fingerprint: firefox
   network: tcp
+  udp: true
 - name: 🇳🇱 荷兰 | NLD 10
-  server: 13.141.36.136
+  server: assets.mediahubcorp.uk
   port: 443
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
+  tls: true
+  alpn:
+  - h2
+  servername: assets.mediahubcorp.uk
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: media.v2.ObjectService
+  udp: true
+- name: '🇩🇪 德国 | DEU 4 #2'
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  type: vless
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
   tls: true
   reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  servername: fc82dfx.nl8.h1clayd.click
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /0616f2d729aa
-    host: fc82dfx.nl8.h1clayd.click
-    mode: auto
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 4
+  server: 204.11.2.50
+  port: 4423
+  type: vless
+  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
+  tls: false
+  flow: xtls-rprx-vision
+  encryption: mlkem768x25519plus.native.0rtt.KlcoulekyxMmL2rjTgsD11-kuDIazvapIUX4Viaxi1E
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: duny.com
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 138.16.185.27
+  port: 443
+  type: vless
+  uuid: Fluffy_VPN-31IiMnqX
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+  servername: ya.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU 3
+  server: 204.11.2.50
+  port: 5349
+  type: vless
+  uuid: 193c06c0-152e-4653-974c-5b2bf02df754
+  tls: false
+  flow: xtls-rprx-vision
+  encryption: mlkem768x25519plus.native.0rtt.QBXTOl3w5URGfb6DWhXETu0dNSgZqYpJwNvP3QSJLVQ
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 8
+  server: nl.alpheratzz.org
+  port: 8443
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  tls: true
+  alpn:
+  - h2
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
   udp: true
 - type: vless
   name: 🇩🇪_德国_youtube@资源分享师_278
@@ -3906,157 +3858,58 @@ proxies:
   grpc-opts:
     grpc-service-name: 99f2107b03f8
   _src: ZYFXS/资源分享师
-- type: vless
-  name: 🇹🇼_台湾_youtube@资源分享师_15
-  server: free.fugui.lol
-  port: 47396
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-  flow: xtls-rprx-vision
-  udp: true
+- name: '🇺🇸 美国 | USA 2 #2'
+  server: 13.141.36.94
+  port: 443
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   tls: true
-  servername: swdist.apple.com
-  sni: swdist.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  _src: ZYFXS/资源分享师
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+  servername: e293c7t.us3.h1clayd.click
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_7|3.4MB/s
+  name: 🇮🇹IT_5|3.1MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.27
+  server: 202.50.253.63
   type: ss
   udp: true
-- type: vless
-  name: NL荷兰(mibei77.com 米贝节点分享) (7)
-  server: 6ff5f9t.fi7.h1clayd.click
+- cipher: aes-256-gcm
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+- name: 🇹🇼 台湾3|@ripaojiedian
+  password: 2902c46c8493
   port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  servername: 6ff5f9t.fi7.h1clayd.click
-  sni: 6ff5f9t.fi7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-- type: vless
-  name: DE德国(mibei77.com 米贝节点分享) (7)
-  server: 153.56.231.182
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  servername: 21fe89t.de35.h1clayd.shop
-  sni: 21fe89t.de35.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-- name: ProxyPool | 🇺🇸 美国 | USA 20
-  server: 196.196.149.34
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-  servername: 35295cx.us8.h1clayd.click
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /1812842934d4
-    host: 35295cx.us8.h1clayd.click
-    mode: auto
-  udp: true
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (8)
-  server: 38.6.222.131
-  port: 11008
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
+  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | USA 11
-  server: ooo.000-3.kdns.fr
-  port: 443
-  type: vless
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  tls: true
-  alpn:
-  - h2
-  servername: ooo.000-3.kdns.fr
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /QXmGxE0L5EiNTZSLayF79ecS
-    host: ooo.000-3.kdns.fr
-    mode: auto
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | C9F20E
-  server: guanwang.awsno.com
-  port: 443
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  sni: guanwang.awsno.com
-  udp: true
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- type: anytls
-  name: 🇹🇼_TW_台湾_IPV4
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: px.ads.linkedin.com
   sni: px.ads.linkedin.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 美国 384
-  type: vmess
-  network: ws
-  server: www.shopify.com
+  type: anytls
+  udp: true
+- type: vless
+  name: DE德国(mibei77.com 米贝节点分享) (12)
+  server: a6225ag.nl22.h1clayd.shop
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
   tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- type: hysteria
-  name: '🇺🇸_US_美国_IPV4 (3) #2'
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
+  servername: a6225ag.nl22.h1clayd.shop
+  sni: a6225ag.nl22.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8
+    short-id: eb65f78c05ca55ff
+  network: grpc
+  grpc-opts:
+    grpc-service-name: a8925b14bd1b
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   server: 188.114.99.137
@@ -4073,18 +3926,228 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 🇩🇪 德国 | DEU 10
-  server: 107.150.93.52
+- name: 🇸🇬 新加坡 | SGP
+  server: 173.234.15.84
+  port: 48994
+  type: trojan
+  password: Z5lvhmLqSc
+  sni: m.microsoft.com
+  skip-cert-verify: true
+  udp: true
+- type: vless
+  name: 爱尔兰(mibei77.com 米贝节点分享) (3)
+  server: 83.141.95.172
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: da5d47t.ch5.h1clayd.click
+  sni: da5d47t.ch5.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+    short-id: 72e12fcf01e0bd79
+- name: 俄罗斯 044
+  type: vless
+  network: tcp
+  server: 185.125.50.21
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- type: vless
+  name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
+  server: 217.60.57.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: glyphs.larchstatic.com
+  sni: glyphs.larchstatic.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  _src: ZYFXS/资源分享师
+- name: US 🇺🇸 | @Raydikalx | C9F20E
+  server: guanwang.awsno.com
+  port: 443
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  sni: guanwang.awsno.com
+  udp: true
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '🇰🇷 韩国 | KOR 2 #2'
+  server: 43.200.6.228
   port: 443
   type: vless
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   tls: true
-  servername: 30b206c7.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: lh.elsa.cloud
+  client-fingerprint: chrome
+  network: tcp
   udp: true
+- name: 🇺🇸 美国 | USA 2
+  server: 192.255.149.219
+  port: 443
+  type: vless
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_7|3.4MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  type: ss
+  udp: true
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: '🇰🇷 韩国 | KOR #2'
+  server: 43.200.6.228
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  sni: www.bing.com
+  skip-cert-verify: true
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (5)
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: anytls
+  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: https://alvin9999.com
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_6|3.7MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.54
+  type: ss
+  udp: true
+- name: 🇪🇸 西班牙 | ESP
+  server: 196.242.3.9
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '🇺🇸 美国 | USA 3 #2'
+  server: 179.254.92.134
+  port: 443
+  type: vless
+  uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: OQu-e59wDwOSwiBBawquNAPhg8Li1hmioWU2Up1TGDw
+    short-id: c33807f76b689c9a
+  servername: assets-70.topp-con.xyz
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- type: vmess
+  name: '@DeltaKroneckerGithub_3021_IPV4'
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   server: 172.67.190.164
@@ -4101,48 +4164,33 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- type: hysteria
-  name: 🇫🇷_FR_法国_IPV4
-  server: 62.210.124.132
-  port: 24667
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: 🇳🇱[www.v2nodes.com] vless-NL-1...
-  network: ws
+- name: 🇺🇸 美国 | USA 3
+  server: 196.196.149.34
   port: 443
-  server: 91.215.43.114
-  servername: session.stream-stars.org
-  tls: true
   type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  ws-opts:
-    headers:
-      Host: session.stream-stars.org
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
-- type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (7)
-  server: 38.6.222.132
-  port: 11008
-  password: dongtaiwang.com
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  servername: bing.com
-  sni: bing.com
+  reality-opts:
+    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
+    short-id: 9acff4d98e2fbcc6
+  servername: 35295cx.us8.h1clayd.click
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /1812842934d4
+    host: 35295cx.us8.h1clayd.click
+    mode: auto
+  udp: true
+- name: 🇯🇵 日本 | JPN
+  server: qlql-b.catcat321.com
+  port: 20082
+  type: trojan
+  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
+  sni: hk.catxstar.com
   skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
+  udp: true
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (6)
+  name: '🇺🇸_US_美国_IPV4 (3) #2'
   server: 137.175.82.41
   port: 20022
   password: dongtaiwang.com
@@ -4155,10 +4203,32 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: 美国 386
+- name: 🇭🇰 香港 | HKG 5
+  server: sfu.gosthk.site
+  port: 57180
+  type: anytls
+  password: 8b29d12c-cba2-4024-9c2b-22852a2261ad
+  udp: true
+  sni: sfu.gosthk.site
+  skip-cert-verify: true
+- type: hysteria
+  name: '🇺🇸_US_美国_IPV4 (2) #2'
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- name: 美国 745
   type: vmess
   network: ws
-  server: 172.64.145.93
+  server: www.shopify.com
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   skip-cert-verify: true
@@ -4169,51 +4239,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- type: vless
-  name: 西班牙(mibei77.com 米贝节点分享) (4)
-  server: 196.196.149.18
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 4935e4t.de25.h1clayd.click
-  sni: 4935e4t.de25.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-- type: vless
-  name: 爱尔兰(mibei77.com 米贝节点分享) (3)
-  server: 83.141.95.172
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: da5d47t.ch5.h1clayd.click
-  sni: da5d47t.ch5.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
-    short-id: 72e12fcf01e0bd79
-- type: vless
-  name: F法国(mibei77.com 米贝节点分享) (2)
-  server: 6bf329t.nl22.h1clayd.shop
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 6bf329t.nl22.h1clayd.shop
-  sni: 6bf329t.nl22.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: 92aee92130b46fe2
 - type: vmess
   name: 🇺🇸_US_美国_IPV4 (3)
   server: 104.18.42.163
@@ -4230,71 +4255,83 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- type: vless
-  name: 🇪🇸ES西班牙丨yoyapai.com (2)
-  server: 196.196.148.85
+- name: '🇳🇱 荷兰 | NLD 3 #2'
+  server: chunk.grg.digital
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
+  type: vless
+  uuid: 7796bb7f-cf58-4ca4-8495-f306454dd38e
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  servername: chunk.grg.digital
   client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- type: vless
-  name: 爱尔兰(mibei77.com 米贝节点分享)
-  server: 83.141.73.90
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
+  network: ws
+  ws-opts:
+    path: /assets/chunk/ru-nl
+    headers:
+      Host: chunk.grg.digital
   udp: true
+- type: tuic
+  name: '🇺🇸_US_美国_IPV4 #2'
+  server: quick2.634570.xyz
+  port: 33556
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
   tls: true
-  servername: e293c7t.us6.h1clayd.click
-  sni: e293c7t.us6.h1clayd.click
+  servername: quick2.634570.xyz
+  sni: quick2.634570.xyz
   skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-- type: vless
-  name: US美国(mibei77.com 米贝节点分享) (13)
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: frames.larchstatic.com
-  sni: frames.larchstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-- alpn:
+  alpn:
   - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: https://alvin9999.com
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
+  congestion-controller: cubic
+  udp-relay-mode: native
+- name: 俄罗斯 002
+  type: vless
+  network: ws
+  server: 91.215.43.114
+  port: 443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  servername: session.stream-stars.org
+  tls: true
+  ws-opts:
+    headers:
+      Host: session.stream-stars.org
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+- name: 爱沙尼亚 001
+  type: vless
+  network: xhttp
+  server: 107.150.93.52
+  port: 443
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  servername: 30b206c7.ferrin.uk
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /
+  encryption: none
+  xudp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: matrix.phonicsindia.mobi
+  port: 48994
+  type: trojan
+  password: Z5lvhmLqSc
+  sni: m.microsoft.com
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ⚡ 高速节点
   - ♻️ 自动选择
+  - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇸🇬 新加坡节点
   - 🇹🇼 台湾节点
+  - 🇰🇷 韩国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🏳️ 其他地区
@@ -4303,143 +4340,167 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
-  - US 🇺🇸 | @Raydikalx | 38C110
-  - 🇮🇹IT_9|2.5MB/s
-  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹IT_8|3.2MB/s
-  - '🇮🇹 意大利 | ITA #1'
+  - '🇺🇸_US_美国_IPV4 #2'
+  - 🇮🇹IT_6|3.7MB/s
+  - 🇮🇹IT_9|2.5MB/s
+  - '🇮🇹 意大利 | ITA #2'
+  - 🇳🇱 荷兰 | NLD 10
+  - 🇺🇸 美国 | USA 2
+  - 🇳🇱 荷兰 | NLD 8
   - 🇮🇹IT_3|3.7MB/s
   - 🇮🇹IT_7|3.4MB/s
-  - 🇮🇹IT_5|3.1MB/s
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇪🇸 西班牙 | ESP
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
-  - '🇮🇹 意大利 | ITA #2'
-  - NL荷兰(mibei77.com 米贝节点分享) (7)
   - US美国(mibei77.com 米贝节点分享) (26)
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇩🇪 德国 | DEU 3
-  - 爱尔兰(mibei77.com 米贝节点分享) (3)
-  - 🇩🇪_德国_youtube@资源分享师_278
-  - 爱尔兰(mibei77.com 米贝节点分享)
-  - ProxyPool | 🇺🇸 美国 | USA 20
-  - 🇺🇸_US_美国_IPV4 (8)
-  - 🇮🇹IT_4|2.8MB/s
-  - '🇺🇸_US_美国_IPV4 (3) #2'
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇭🇰 香港 | HKG 5
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - 🇹🇼 台湾3|@ripaojiedian
+  - '🇳🇱 荷兰 | NLD 3 #2'
+  - 🇺🇸_US_美国_IPV4 (5)
+  - '🇰🇷 韩国 | KOR #2'
   - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
-  - 🇳🇱 荷兰 | NLD 10
-  - DE德国(mibei77.com 米贝节点分享) (7)
-  - 🇩🇪 德国 | DEU 10
-  - 🇺🇸_US_美国_IPV4 (3)
-  - 美国 386
-  - 🇳🇱 荷兰 | NLD 4
-  - 西班牙(mibei77.com 米贝节点分享) (4)
-  - 🇺🇸_US_美国_IPV4 (7)
-  - 🇪🇸ES西班牙丨yoyapai.com (2)
-  - US美国(mibei77.com 米贝节点分享) (13)
-  - https://alvin9999.com
-  - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇫🇷_FR_法国_IPV4
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
-  - F法国(mibei77.com 米贝节点分享) (2)
-  - 美国 384
-  - '🇺🇸 美国 | USA #11'
+  - https://alvin9999.com
+  - 🇪🇸 西班牙 | ESP
+  - 爱沙尼亚 001
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇮🇹IT_4|2.8MB/s
+  - '🇮🇹 意大利 | ITA #1'
+  - '🇺🇸 美国 | USA 3 #2'
+  - '🇩🇪 德国 | DEU 4 #2'
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
+  - '🇺🇸_US_美国_IPV4 (3) #2'
+  - '🇺🇸_US_美国_IPV4 (2) #2'
+  - 🇮🇹IT_5|3.1MB/s
+  - 🇺🇸_US_美国_IPV4 (3)
+  - '🇰🇷 韩国 | KOR 2 #2'
+  - 爱尔兰(mibei77.com 米贝节点分享) (3)
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 美国 | USA 3
+  - 美国 745
+  - '🇳🇱 荷兰 | NLD #2'
+  - 🇹🇼_TW_台湾_IPV4
+  - DE德国(mibei77.com 米贝节点分享) (12)
+  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  - 🇩🇪 德国 | DEU 3
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇳🇱 荷兰 | NLD 2
+  - 俄罗斯 002
+  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇩🇪 德国 | DEU 4
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇸🇬 新加坡 | SGP
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: ☑️ 手动切换
   type: select
   proxies:
-  - US 🇺🇸 | @Raydikalx | 38C110
-  - 🇮🇹IT_9|2.5MB/s
-  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹IT_8|3.2MB/s
-  - '🇮🇹 意大利 | ITA #1'
+  - '🇺🇸_US_美国_IPV4 #2'
+  - 🇮🇹IT_6|3.7MB/s
+  - 🇮🇹IT_9|2.5MB/s
+  - '🇮🇹 意大利 | ITA #2'
+  - 🇳🇱 荷兰 | NLD 10
+  - 🇺🇸 美国 | USA 2
+  - 🇳🇱 荷兰 | NLD 8
   - 🇮🇹IT_3|3.7MB/s
   - 🇮🇹IT_7|3.4MB/s
-  - 🇮🇹IT_5|3.1MB/s
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇪🇸 西班牙 | ESP
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
-  - '🇮🇹 意大利 | ITA #2'
-  - NL荷兰(mibei77.com 米贝节点分享) (7)
   - US美国(mibei77.com 米贝节点分享) (26)
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇩🇪 德国 | DEU 3
-  - 爱尔兰(mibei77.com 米贝节点分享) (3)
-  - 🇩🇪_德国_youtube@资源分享师_278
-  - 爱尔兰(mibei77.com 米贝节点分享)
-  - ProxyPool | 🇺🇸 美国 | USA 20
-  - 🇺🇸_US_美国_IPV4 (8)
-  - 🇮🇹IT_4|2.8MB/s
-  - '🇺🇸_US_美国_IPV4 (3) #2'
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇭🇰 香港 | HKG 5
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - 🇹🇼 台湾3|@ripaojiedian
+  - '🇳🇱 荷兰 | NLD 3 #2'
+  - 🇺🇸_US_美国_IPV4 (5)
+  - '🇰🇷 韩国 | KOR #2'
   - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
-  - 🇳🇱 荷兰 | NLD 10
-  - DE德国(mibei77.com 米贝节点分享) (7)
-  - 🇩🇪 德国 | DEU 10
-  - 🇺🇸_US_美国_IPV4 (3)
-  - 美国 386
-  - 🇳🇱 荷兰 | NLD 4
-  - 西班牙(mibei77.com 米贝节点分享) (4)
-  - 🇺🇸_US_美国_IPV4 (7)
-  - 🇪🇸ES西班牙丨yoyapai.com (2)
-  - US美国(mibei77.com 米贝节点分享) (13)
-  - https://alvin9999.com
-  - ProxyPool | 🇺🇸 美国 | USA 5
   - 🇫🇷_FR_法国_IPV4
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
-  - F法国(mibei77.com 米贝节点分享) (2)
-  - 美国 384
-  - '🇺🇸 美国 | USA #11'
-  - 🇳🇱 荷兰 | NLD 6
-  - 🇹🇼_台湾_youtube@资源分享师_62
-  - 🇹🇼_台湾_youtube@资源分享师_15
-  - 🇺🇸 美国 | USA 11
+  - https://alvin9999.com
+  - 🇪🇸 西班牙 | ESP
+  - 爱沙尼亚 001
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇮🇹IT_4|2.8MB/s
+  - '🇮🇹 意大利 | ITA #1'
+  - '🇺🇸 美国 | USA 3 #2'
+  - '🇩🇪 德国 | DEU 4 #2'
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
+  - '🇺🇸_US_美国_IPV4 (3) #2'
+  - '🇺🇸_US_美国_IPV4 (2) #2'
+  - 🇮🇹IT_5|3.1MB/s
+  - 🇺🇸_US_美国_IPV4 (3)
+  - '🇰🇷 韩国 | KOR 2 #2'
+  - 爱尔兰(mibei77.com 米贝节点分享) (3)
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 美国 | USA 3
+  - 美国 745
+  - '🇳🇱 荷兰 | NLD #2'
+  - 🇹🇼_TW_台湾_IPV4
+  - DE德国(mibei77.com 米贝节点分享) (12)
+  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  - 🇩🇪 德国 | DEU 3
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇳🇱 荷兰 | NLD 2
+  - 俄罗斯 002
+  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇩🇪 德国 | DEU 4
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇸🇬 新加坡 | SGP
+  - '🇺🇸 美国 | USA 2 #2'
+  - 🇩🇪_德国_youtube@资源分享师_278
+  - 俄罗斯 044
+  - 🇯🇵 日本 | JPN
 - name: ⚡ 高速节点
   type: url-test
   proxies:
-  - US 🇺🇸 | @Raydikalx | 38C110
-  - 🇮🇹IT_9|2.5MB/s
-  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹IT_8|3.2MB/s
-  - '🇮🇹 意大利 | ITA #1'
+  - '🇺🇸_US_美国_IPV4 #2'
+  - 🇮🇹IT_6|3.7MB/s
+  - 🇮🇹IT_9|2.5MB/s
+  - '🇮🇹 意大利 | ITA #2'
+  - 🇳🇱 荷兰 | NLD 10
+  - 🇺🇸 美国 | USA 2
+  - 🇳🇱 荷兰 | NLD 8
   - 🇮🇹IT_3|3.7MB/s
   - 🇮🇹IT_7|3.4MB/s
-  - 🇮🇹IT_5|3.1MB/s
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇪🇸 西班牙 | ESP
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
+  - US美国(mibei77.com 米贝节点分享) (26)
+  - 🇭🇰 香港 | HKG 5
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇭🇰 香港节点
+  type: url-test
+  proxies:
+  - 🇭🇰 香港 | HKG 5
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇺🇸 美国节点
   type: url-test
   proxies:
-  - US 🇺🇸 | @Raydikalx | 38C110
+  - '🇺🇸_US_美国_IPV4 #2'
+  - 🇺🇸 美国 | USA 2
   - US美国(mibei77.com 米贝节点分享) (26)
-  - ProxyPool | 🇺🇸 美国 | USA 20
-  - 🇺🇸_US_美国_IPV4 (8)
-  - '🇺🇸_US_美国_IPV4 (3) #2'
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇺🇸_US_美国_IPV4 (5)
   - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - '🇺🇸 美国 | USA 3 #2'
+  - '🇺🇸_US_美国_IPV4 (3) #2'
+  - '🇺🇸_US_美国_IPV4 (2) #2'
   - 🇺🇸_US_美国_IPV4 (3)
-  - 美国 386
-  - 🇺🇸_US_美国_IPV4 (7)
-  - US美国(mibei77.com 米贝节点分享) (13)
-  - ProxyPool | 🇺🇸 美国 | USA 5
-  - 美国 384
-  - '🇺🇸 美国 | USA #11'
+  - 🇺🇸 美国 | USA 3
+  - 美国 745
+  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇸🇬 新加坡节点
+  type: url-test
+  proxies:
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇸🇬 新加坡 | SGP
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4451,23 +4512,40 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
+- name: 🇰🇷 韩国节点
+  type: url-test
+  proxies:
+  - '🇰🇷 韩国 | KOR #2'
+  - '🇰🇷 韩国 | KOR 2 #2'
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
 - name: 🇩🇪 德国节点
   type: url-test
   proxies:
+  - '🇩🇪 德国 | DEU 4 #2'
+  - DE德国(mibei77.com 米贝节点分享) (12)
   - 🇩🇪 德国 | DEU 3
-  - 🇩🇪_德国_youtube@资源分享师_278
-  - DE德国(mibei77.com 米贝节点分享) (7)
-  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪 德国 | DEU 4
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇷🇺 俄罗斯节点
+  type: url-test
+  proxies:
+  - 俄罗斯 002
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇳🇱 荷兰节点
   type: url-test
   proxies:
-  - NL荷兰(mibei77.com 米贝节点分享) (7)
   - 🇳🇱 荷兰 | NLD 10
-  - 🇳🇱 荷兰 | NLD 4
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇳🇱 荷兰 | NLD 8
+  - '🇳🇱 荷兰 | NLD 3 #2'
+  - 🇳🇱 荷兰 | NLD 3
+  - '🇳🇱 荷兰 | NLD #2'
+  - 🇳🇱 荷兰 | NLD 2
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4475,30 +4553,28 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇫🇷_FR_法国_IPV4
-  - F法国(mibei77.com 米贝节点分享) (2)
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🏳️ 其他地区
   type: url-test
   proxies:
-  - 🇮🇹IT_9|2.5MB/s
-  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  - 🇮🇹IT_6|3.7MB/s
   - 🇮🇹IT_8|3.2MB/s
-  - '🇮🇹 意大利 | ITA #1'
+  - 🇮🇹IT_6|3.7MB/s
+  - 🇮🇹IT_9|2.5MB/s
+  - '🇮🇹 意大利 | ITA #2'
   - 🇮🇹IT_3|3.7MB/s
   - 🇮🇹IT_7|3.4MB/s
-  - 🇮🇹IT_5|3.1MB/s
-  - 🇪🇸 西班牙 | ESP
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
-  - '🇮🇹 意大利 | ITA #2'
-  - 爱尔兰(mibei77.com 米贝节点分享) (3)
-  - 爱尔兰(mibei77.com 米贝节点分享)
-  - 🇮🇹IT_4|2.8MB/s
-  - 西班牙(mibei77.com 米贝节点分享) (4)
-  - 🇪🇸ES西班牙丨yoyapai.com (2)
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   - https://alvin9999.com
+  - 🇪🇸 西班牙 | ESP
+  - 爱沙尼亚 001
+  - 🇮🇹IT_4|2.8MB/s
+  - '🇮🇹 意大利 | ITA #1'
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
+  - 🇮🇹IT_5|3.1MB/s
+  - 爱尔兰(mibei77.com 米贝节点分享) (3)
+  - '@DeltaKroneckerGithub_3021_IPV4'
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4518,9 +4594,13 @@ proxy-groups:
   type: select
   proxies:
   - 🚀 节点选择
+  - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇸🇬 新加坡节点
   - 🇹🇼 台湾节点
+  - 🇰🇷 韩国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🏳️ 其他地区
@@ -4531,51 +4611,56 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - US 🇺🇸 | @Raydikalx | 38C110
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇩🇪 德国 | DEU 3
-  - 🇩🇪_德国_youtube@资源分享师_278
-  - ProxyPool | 🇺🇸 美国 | USA 20
-  - 🇺🇸_US_美国_IPV4 (8)
-  - '🇺🇸_US_美国_IPV4 (3) #2'
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - US 🇺🇸 | @Raydikalx | C9F20E
-  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
+  - '🇺🇸_US_美国_IPV4 #2'
   - 🇳🇱 荷兰 | NLD 10
-  - 🇩🇪 德国 | DEU 10
-  - 🇺🇸_US_美国_IPV4 (3)
-  - 🇳🇱 荷兰 | NLD 4
-  - 🇺🇸_US_美国_IPV4 (7)
-  - ProxyPool | 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 2
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇹🇼 台湾3|@ripaojiedian
+  - '🇳🇱 荷兰 | NLD 3 #2'
+  - 🇺🇸_US_美国_IPV4 (5)
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - 🇫🇷_FR_法国_IPV4
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
-  - '🇺🇸 美国 | USA #11'
-  - 🇮🇹IT_9|2.5MB/s
-  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  - 🇮🇹IT_6|3.7MB/s
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇳🇱 荷兰 | NLD 3
+  - '🇺🇸 美国 | USA 3 #2'
+  - '🇩🇪 德国 | DEU 4 #2'
+  - '🇺🇸_US_美国_IPV4 (3) #2'
+  - '🇺🇸_US_美国_IPV4 (2) #2'
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸 美国 | USA 3
+  - '🇳🇱 荷兰 | NLD #2'
+  - 🇹🇼_TW_台湾_IPV4
+  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  - 🇩🇪 德国 | DEU 3
+  - 🇸🇬 新加坡 | SGP 2
+  - 🇳🇱 荷兰 | NLD 2
+  - US 🇺🇸 | @Raydikalx | C9F20E
+  - 🇩🇪 德国 | DEU 4
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇸🇬 新加坡 | SGP
   - 🇮🇹IT_8|3.2MB/s
-  - '🇮🇹 意大利 | ITA #1'
+  - 🇮🇹IT_6|3.7MB/s
+  - 🇮🇹IT_9|2.5MB/s
+  - '🇮🇹 意大利 | ITA #2'
   - 🇮🇹IT_3|3.7MB/s
   - 🇮🇹IT_7|3.4MB/s
-  - 🇮🇹IT_5|3.1MB/s
-  - 🇪🇸 西班牙 | ESP
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
-  - '🇮🇹 意大利 | ITA #2'
-  - NL荷兰(mibei77.com 米贝节点分享) (7)
   - US美国(mibei77.com 米贝节点分享) (26)
-  - 爱尔兰(mibei77.com 米贝节点分享) (3)
-  - 爱尔兰(mibei77.com 米贝节点分享)
-  - 🇮🇹IT_4|2.8MB/s
-  - DE德国(mibei77.com 米贝节点分享) (7)
-  - 美国 386
-  - 西班牙(mibei77.com 米贝节点分享) (4)
-  - 🇪🇸ES西班牙丨yoyapai.com (2)
-  - US美国(mibei77.com 米贝节点分享) (13)
+  - 🇭🇰 香港 | HKG 5
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - '🇰🇷 韩国 | KOR #2'
   - https://alvin9999.com
-  - F法国(mibei77.com 米贝节点分享) (2)
-  - 美国 384
+  - 🇪🇸 西班牙 | ESP
+  - 爱沙尼亚 001
+  - 🇮🇹IT_4|2.8MB/s
+  - '🇮🇹 意大利 | ITA #1'
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_65
+  - 🇮🇹IT_5|3.1MB/s
+  - '🇰🇷 韩国 | KOR 2 #2'
+  - 爱尔兰(mibei77.com 米贝节点分享) (3)
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 美国 745
+  - DE德国(mibei77.com 米贝节点分享) (12)
+  - 俄罗斯 002
 - name: 🔍 谷歌专线
   type: url-test
   url: https://www.google.com/generate_204
@@ -4587,9 +4672,13 @@ proxy-groups:
   proxies:
   - ⚡ 高速节点
   - 🚀 节点选择
+  - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇸🇬 新加坡节点
   - 🇹🇼 台湾节点
+  - 🇰🇷 韩国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🏳️ 其他地区
@@ -4601,9 +4690,13 @@ proxy-groups:
   - ⚡ 高速节点
   - 🚀 节点选择
   - ♻️ 自动选择
+  - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇸🇬 新加坡节点
   - 🇹🇼 台湾节点
+  - 🇰🇷 韩国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🏳️ 其他地区
@@ -4614,9 +4707,13 @@ proxy-groups:
   - ⚡ 高速节点
   - 🚀 节点选择
   - ♻️ 自动选择
+  - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇸🇬 新加坡节点
   - 🇹🇼 台湾节点
+  - 🇰🇷 韩国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🏳️ 其他地区
@@ -4641,9 +4738,13 @@ proxy-groups:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇸🇬 新加坡节点
   - 🇹🇼 台湾节点
+  - 🇰🇷 韩国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🏳️ 其他地区
