@@ -1,5 +1,5 @@
 # 由 fetch_validate.py 自动生成 —— 节点经过内核真实握手验证
-# 生成时间 2026-12-21 00:28:12  可用节点 78 个
+# 生成时间 2026-12-21 06:27:26  可用节点 75 个
 mixed-port: 7890
 allow-lan: false
 bind-address: '*'
@@ -3679,17 +3679,144 @@ rules:
 - DOMAIN-SUFFIX,picjs.xyz,🚀 节点选择
 - MATCH,🐟 漏网之鱼
 proxies:
-- name: TW-ANYTLS-01
-  type: anytls
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  udp: true
-  password: 0324fbc29561
-  sni: px.ads.linkedin.com
+- name: 🇻🇳 越南 | VNM
+  password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
+  port: 12344
+  server: see.dongliyun.click
   skip-cert-verify: true
+  type: anytls
+  udp: true
+- type: ss
+  name: 🇺🇸_美国_youtube@资源分享师_161
+  server: 76.9.109.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_516
+  server: 82.153.62.190
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_651
+  server: 82.153.62.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: DE-SS-05
+  type: ss
+  server: 82.153.62.136
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇺🇸_美国_youtube@资源分享师_635
+  server: 76.9.109.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇺🇸_美国_youtube@资源分享师_512
+  server: 76.9.109.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_634
+  server: 82.153.62.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: UN-SS-12
+  type: ss
+  server: 76.9.109.63
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_171
+  server: 82.153.233.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: UN-SS-09
+  type: ss
+  server: 76.9.109.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_210
+  server: 82.153.62.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇺🇸_美国_youtube@资源分享师_633
+  server: 76.9.109.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇺🇸_美国_youtube@资源分享师_481
+  server: 76.9.109.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
 - name: US-SS-13
   type: ss
   server: 76.9.109.54
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE-SS-42
+  type: ss
+  server: 82.153.62.172
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -3704,36 +3831,22 @@ proxies:
   tls: false
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_515
-  server: 82.153.62.117
-  port: 19999
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_19|1.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: CH-SS-01
+  port: 19999
+  server: 82.153.62.54
   type: ss
-  server: 82.153.233.81
-  port: 19999
   udp: true
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_633
-  server: 76.9.109.18
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
+  server: 82.153.233.9
+  type: ss
 - type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_47
-  server: 82.153.62.27
+  name: 🇬🇧_英国_youtube@资源分享师_50
+  server: 82.153.62.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -3752,32 +3865,8 @@ proxies:
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
 - type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_516
-  server: 82.153.62.190
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: BE-SS-05
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SE-SS-04
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_93
-  server: 82.153.62.36
+  name: 🇬🇧_英国_youtube@资源分享师_48
+  server: 82.153.62.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -3786,8 +3875,8 @@ proxies:
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
 - type: ss
-  name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_587
-  server: 151.247.88.54
+  name: 🇬🇧_英国_youtube@资源分享师_515
+  server: 82.153.62.117
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -3795,23 +3884,6 @@ proxies:
   tls: false
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇨🇦_加拿大_youtube@资源分享师_569
-  server: 178.93.212.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: UN-SS-35
-  type: ss
-  server: 178.93.212.126
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: CH-SS-05
   type: ss
   server: 82.153.233.63
@@ -3819,113 +3891,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: BE-SS-02
-  type: ss
-  server: 188.191.111.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CA-SS-14
-  type: ss
-  server: 178.93.212.117
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: ss
-  name: 🇨🇦_加拿大_youtube@资源分享师_570
-  server: 178.93.212.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: CA-SS-04
-  type: ss
-  server: 178.93.212.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SE-SS-06
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #16'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.72
-  type: ss
-  udp: true
-- type: ss
-  name: 🇨🇦_加拿大_youtube@资源分享师_568
-  server: 178.93.212.162
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: 🇩🇪DE_326|566KB/s|F003-260618 [1ae6b8735b
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.108
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: DE-SS-05
-  type: ss
-  server: 82.153.62.136
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: CA-SS-06
-  type: ss
-  server: 178.93.212.189
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SE-SS-01
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.99
-  type: ss
-- name: US-SS-12
-  type: ss
-  server: 185.155.103.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-127
-  type: ss
-  server: 202.50.253.108
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇩🇪_德国_youtube@资源分享师_333
-  server: 64.204.147.252
+  name: 🇬🇧_英国_youtube@资源分享师_143
+  server: 82.153.62.163
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -3934,8 +3902,8 @@ proxies:
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
 - type: ss
-  name: 🇪🇸_西班牙_youtube@资源分享师_367
-  server: 93.177.115.18
+  name: 🇬🇧_英国_youtube@资源分享师_532
+  server: 158.173.134.9
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -3943,252 +3911,6 @@ proxies:
   tls: false
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇪🇸_西班牙_youtube@资源分享师_533
-  server: 93.177.115.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: vless
-  name: 🇬🇧_英国_youtube@资源分享师_32
-  server: 82.153.62.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  _src: ZYFXS/资源分享师
-- name: DE-SS-37
-  type: ss
-  server: 151.242.31.153
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_635
-  server: 76.9.109.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇦_乌克兰_youtube@资源分享师_295
-  server: 188.191.111.39
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_161
-  server: 76.9.109.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_144
-  server: 173.232.182.169
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  _src: ZYFXS/资源分享师
-- name: DE-SS-42
-  type: ss
-  server: 82.153.62.172
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_50
-  server: 82.153.62.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: 🇨🇭CH_1|1.2MB/s
-  server: 82.153.233.16
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  network: tcp
-  packet-encoding: xudp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: vless
-  name: 🇺🇦_乌克兰_youtube@资源分享师_28
-  server: 188.191.111.47
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_482
-  server: 40.27.216.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_8|1.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.54
-  type: ss
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_24|1.5MB/s
-  port: 25671
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_165
-  server: 76.9.109.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  _src: ZYFXS/资源分享师
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_23|1.6MB/s
-  port: 25672
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- name: CA-SS-09
-  type: ss
-  server: 178.93.212.216
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT-SS-55
-  type: ss
-  server: 202.50.253.18
-  port: 2999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: vless
-  name: 🇺🇦_乌克兰_youtube@资源分享师_71
-  server: 188.191.111.37
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  _src: ZYFXS/资源分享师
-- type: vless
-  name: youtube@资源分享师_190
-  server: 104.21.33.59
-  port: 443
-  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
-  udp: true
-  tls: true
-  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  sni: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560
-    headers:
-      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  _src: ZYFXS/资源分享师
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_22|1.6MB/s
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
 - name: SE-SS-08
   type: ss
   server: 151.247.88.81
@@ -4196,44 +3918,30 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇲🇽_墨西哥_youtube@资源分享师_628
-  server: 151.242.20.36
+- name: UN-SS-03
+  type: ss
+  server: 178.93.212.72
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
   udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_480
-  server: 158.173.6.209
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH-SS-01
+  type: ss
+  server: 82.153.233.81
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
   udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_19|1.1MB/s
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: BE-SS-01
+  type: ss
+  server: 188.191.111.19
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_517
-  server: 82.153.62.108
+  name: 🇨🇦_加拿大_youtube@资源分享师_579
+  server: 178.93.212.135
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -4251,18 +3959,199 @@ proxies:
   tls: false
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
+- name: BE-SS-02
+  type: ss
+  server: 188.191.111.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: UN-SS-32
+  type: ss
+  server: 151.242.31.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_224
+  server: 151.247.88.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: DE-SS-06
+  type: ss
+  server: 158.173.140.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇬🇧_英国_youtube@资源分享师_93
+  server: 82.153.62.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: UN-SS-35
+  type: ss
+  server: 178.93.212.126
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA-SS-06
+  type: ss
+  server: 178.93.212.189
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CA-SS-04
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇨🇦_加拿大_youtube@资源分享师_582
+  server: 178.93.212.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: DE-SS-19
+  type: ss
+  server: 82.153.62.154
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇨🇦_加拿大_youtube@资源分享师_568
+  server: 178.93.212.162
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇨🇦_加拿大_youtube@资源分享师_570
+  server: 178.93.212.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: DE-SS-26
+  type: ss
+  server: 151.242.31.171
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: BE-SS-05
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: 🇨🇭CH_10|1011KB/s
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.54
-  skip-cert-verify: true
+  server: 64.204.147.135
+  type: ss
+- name: DE-SS-37
+  type: ss
+  server: 151.242.31.153
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE-SS-23
+  type: ss
+  server: 64.204.147.72
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇨🇦_加拿大_youtube@资源分享师_255
+  server: 178.93.212.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
   tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇨🇦_加拿大_youtube@资源分享师_569
+  server: 178.93.212.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇩🇪_德国_youtube@资源分享师_43
+  server: 64.204.147.207
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_26|1.1MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.243
   type: ss
   udp: true
+- name: CA-SS-15
+  type: ss
+  server: 178.93.212.180
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.36
+  type: ss
+- name: SE-SS-04
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_16
-  server: 173.232.182.52
+  name: 🇺🇸_美国_youtube@资源分享师_165
+  server: 76.9.109.79
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
@@ -4276,16 +4165,48 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   _src: ZYFXS/资源分享师
-- name: UN-SS-07
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_141
+  server: 76.9.109.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  _src: ZYFXS/资源分享师
+- name: DE-SS-35
   type: ss
-  server: 178.93.212.225
+  server: 64.204.147.45
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_194
+  server: 76.9.109.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  _src: ZYFXS/资源分享师
 - type: ss
-  name: 🇪🇸_西班牙_youtube@资源分享师_638
-  server: 93.177.115.90
+  name: 🇩🇪_德国_youtube@资源分享师_632
+  server: 64.204.147.198
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -4293,102 +4214,117 @@ proxies:
   tls: false
   skip-cert-verify: false
   _src: ZYFXS/资源分享师
-- name: CA-SS-07
-  type: ss
-  server: 178.93.212.144
-  port: 19999
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_439
+  server: 173.232.182.151
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_22|1.2MB/s
-  port: 35678
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_650
-  server: 158.173.4.209
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
   skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_484
-  server: 40.27.216.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- name: UN-SS-37
-  type: ss
-  server: 185.122.130.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 台湾3|@ripaojiedian
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_1|1.3MB/s
-  port: 24667
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 'https://a*******9.com #2'
-  port: 33221
+  name: 🇺🇸US_23|1.6MB/s
+  port: 25672
   protocol: udp
-  server: 62.210.70.191
+  server: 137.175.82.41
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   up: 11 Mbps
+- type: ss
+  name: 🇩🇪_德国_youtube@资源分享师_56
+  server: 64.204.147.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_1|1.1MB/s
-  port: 36699
+  down: 55 Mbps
+  name: 🇺🇸US_22|1.6MB/s
+  port: 25673
   protocol: udp
-  server: 163.172.117.163
+  server: 137.175.82.41
   skip-cert-verify: true
+  sni: bing.com
   type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 🇨🇭CH_3|1.7MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.9
-  type: ss
+  up: 11 Mbps
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_151
+  server: 173.232.182.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_133
+  server: 173.232.182.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇺🇸_美国_youtube@资源分享师_480
+  server: 158.173.6.209
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- name: CA-SS-03
+  type: ss
+  server: 178.93.212.171
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 🇺🇸US_24|1.5MB/s
+  port: 25671
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
 - name: 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
   alpn:
   - h2
@@ -4429,43 +4365,57 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: rsvnor.oi6nyeiv51.h1cloud.lol
-- name: US-SS-21
-  type: ss
-  server: 185.155.103.209
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇬🇧_英国_youtube@资源分享师_143
-  server: 82.153.62.163
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_481
-  server: 76.9.109.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_483
-  server: 40.27.216.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  _src: ZYFXS/资源分享师
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_19|1.1MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.20
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 'https://a*******9.com #2'
+  port: 33221
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_1|1.1MB/s
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_1|1.3MB/s
+  port: 24667
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -4473,7 +4423,6 @@ proxy-groups:
   - ⚡ 高带宽节点
   - ♻️ 自动选择
   - 🇺🇸 美国节点
-  - 🇹🇼 台湾节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
   - 🇫🇷 法国节点
@@ -4484,256 +4433,249 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
-  - TW-ANYTLS-01
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇺🇸_美国_youtube@资源分享师_161
-  - US-SS-13
-  - 🇺🇸_美国_youtube@资源分享师_633
-  - 🇬🇧_英国_youtube@资源分享师_516
-  - 🇺🇸_美国_youtube@资源分享师_635
-  - 🇬🇧_英国_youtube@资源分享师_647
-  - CH-SS-01
-  - 🇬🇧_英国_youtube@资源分享师_517
   - 🇺🇸_美国_youtube@资源分享师_481
-  - 🇨🇭CH_3|1.7MB/s
+  - CH-SS-01
+  - DE-SS-19
+  - 🇩🇪DE_19|1.5MB/s
+  - UN-SS-09
+  - US-SS-13
+  - 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  - UN-SS-12
+  - 🇺🇸_美国_youtube@资源分享师_635
+  - 🇺🇸_美国_youtube@资源分享师_512
+  - DE-SS-42
+  - 🇬🇧_英国_youtube@资源分享师_50
+  - 🇬🇧_英国_youtube@资源分享师_143
   - 🇬🇧_英国_youtube@资源分享师_515
-  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇬🇧_英国_youtube@资源分享师_516
+  - 🇬🇧_英国_youtube@资源分享师_171
+  - 🇺🇸_美国_youtube@资源分享师_161
+  - 🇬🇧_英国_youtube@资源分享师_93
   - CH-SS-05
   - DE-SS-05
-  - 🇩🇪DE_8|1.2MB/s
-  - 🇬🇧_英国_youtube@资源分享师_47
-  - 🇨🇭CH_10|1011KB/s
-  - 🇬🇧_英国_youtube@资源分享师_50
-  - 🇺🇦_乌克兰_youtube@资源分享师_295
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_587
-  - 🇬🇧_英国_youtube@资源分享师_93
-  - SE-SS-06
-  - CA-SS-14
-  - CA-SS-04
-  - CA-SS-06
-  - CA-SS-09
-  - BE-SS-02
-  - UN-SS-07
-  - 🇺🇸_美国_youtube@资源分享师_484
-  - 🇨🇦_加拿大_youtube@资源分享师_569
-  - 🇨🇦_加拿大_youtube@资源分享师_571
-  - CA-SS-07
+  - 🇬🇧_英国_youtube@资源分享师_210
+  - 🇻🇳 越南 | VNM
   - BE-SS-05
-  - DE-SS-37
-  - 🇨🇦_加拿大_youtube@资源分享师_570
-  - UN-SS-35
-  - 🇨🇦_加拿大_youtube@资源分享师_568
-  - 🇬🇧_英国_youtube@资源分享师_143
-  - 🇺🇸_美国_youtube@资源分享师_480
-  - IT-SS-55
-  - SE-SS-08
-  - 🇪🇸_西班牙_youtube@资源分享师_533
-  - 🇪🇸_西班牙_youtube@资源分享师_367
-  - 🇺🇸_美国_youtube@资源分享师_650
-  - 🇺🇸_美国_youtube@资源分享师_483
+  - BE-SS-01
+  - 🇬🇧_英国_youtube@资源分享师_48
+  - 🇬🇧_英国_youtube@资源分享师_651
+  - 🇨🇦_加拿大_youtube@资源分享师_582
   - SE-SS-04
-  - '🇩🇪 德国 | DEU #16'
-  - 🇺🇸_美国_youtube@资源分享师_482
-  - US-SS-21
+  - DE-SS-06
+  - UN-SS-32
+  - DE-SS-37
+  - UN-SS-35
+  - 🇬🇧_英国_youtube@资源分享师_74
+  - SE-SS-08
+  - BE-SS-02
+  - 🇨🇦_加拿大_youtube@资源分享师_255
+  - 🇬🇧_英国_youtube@资源分享师_532
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_224
+  - 🇬🇧_英国_youtube@资源分享师_647
+  - CA-SS-04
+  - CA-SS-15
+  - CA-SS-06
+  - 🇨🇦_加拿大_youtube@资源分享师_571
+  - 🇨🇦_加拿大_youtube@资源分享师_569
+  - 🇨🇦_加拿大_youtube@资源分享师_579
+  - 🇩🇪DE_26|1.1MB/s
+  - CA-SS-03
+  - 🇩🇪_德国_youtube@资源分享师_43
+  - UN-SS-03
+  - 🇨🇦_加拿大_youtube@资源分享师_568
+  - DE-SS-23
+  - DE-SS-26
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 🇩🇪DE_326|566KB/s|F003-260618 [1ae6b8735b
-  - 🇺🇦_乌克兰_youtube@资源分享师_28
-  - 🇺🇸_美国_youtube@资源分享师_165
-  - 🇪🇸_西班牙_youtube@资源分享师_638
-  - UN-SS-37
-  - IT-SS-127
-  - US-SS-12
-  - 🇲🇽_墨西哥_youtube@资源分享师_628
+  - 🇩🇪_德国_youtube@资源分享师_56
+  - 🇺🇸_美国_youtube@资源分享师_480
+  - DE-SS-35
+  - 🇨🇦_加拿大_youtube@资源分享师_570
+  - 🇩🇪_德国_youtube@资源分享师_632
+  - 🇬🇧_英国_youtube@资源分享师_634
   - 🇫🇷FR_1|1.3MB/s
+  - 'https://a*******9.com #2'
+  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_165
   - 🇺🇸US_22|1.6MB/s
   - 🇺🇸US_24|1.5MB/s
-  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_141
+  - 🇺🇸_美国_youtube@资源分享师_194
   - 🇺🇸US_23|1.6MB/s
-  - 🇺🇸US_22|1.2MB/s
-  - 🇺🇸US_19|1.1MB/s
-  - youtube@资源分享师_190
-  - 🇺🇸_美国_youtube@资源分享师_144
-  - 'https://a*******9.com #2'
-  - 🇺🇸_美国_youtube@资源分享师_16
-  - 🇺🇦_乌克兰_youtube@资源分享师_71
-  - 🇬🇧_英国_youtube@资源分享师_32
+  - 🇺🇸_美国_youtube@资源分享师_439
+  - 🇺🇸_美国_youtube@资源分享师_133
+  - 🇺🇸_美国_youtube@资源分享师_151
+  - 🇺🇸_美国_youtube@资源分享师_633
   - 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
-  - 🇨🇭CH_1|1.2MB/s
-  - SE-SS-01
-  - DE-SS-42
-  - 🇩🇪_德国_youtube@资源分享师_333
+  - 🇺🇸US_19|1.1MB/s
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: ☑️ 手动切换
   type: select
   proxies:
-  - TW-ANYTLS-01
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇺🇸_美国_youtube@资源分享师_161
-  - US-SS-13
-  - 🇺🇸_美国_youtube@资源分享师_633
-  - 🇬🇧_英国_youtube@资源分享师_516
-  - 🇺🇸_美国_youtube@资源分享师_635
-  - 🇬🇧_英国_youtube@资源分享师_647
-  - CH-SS-01
-  - 🇬🇧_英国_youtube@资源分享师_517
   - 🇺🇸_美国_youtube@资源分享师_481
-  - 🇨🇭CH_3|1.7MB/s
+  - CH-SS-01
+  - DE-SS-19
+  - 🇩🇪DE_19|1.5MB/s
+  - UN-SS-09
+  - US-SS-13
+  - 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  - UN-SS-12
+  - 🇺🇸_美国_youtube@资源分享师_635
+  - 🇺🇸_美国_youtube@资源分享师_512
+  - DE-SS-42
+  - 🇬🇧_英国_youtube@资源分享师_50
+  - 🇬🇧_英国_youtube@资源分享师_143
   - 🇬🇧_英国_youtube@资源分享师_515
-  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇬🇧_英国_youtube@资源分享师_516
+  - 🇬🇧_英国_youtube@资源分享师_171
+  - 🇺🇸_美国_youtube@资源分享师_161
+  - 🇬🇧_英国_youtube@资源分享师_93
   - CH-SS-05
   - DE-SS-05
-  - 🇩🇪DE_8|1.2MB/s
-  - 🇬🇧_英国_youtube@资源分享师_47
-  - 🇨🇭CH_10|1011KB/s
-  - 🇬🇧_英国_youtube@资源分享师_50
-  - 🇺🇦_乌克兰_youtube@资源分享师_295
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_587
-  - 🇬🇧_英国_youtube@资源分享师_93
-  - SE-SS-06
-  - CA-SS-14
-  - CA-SS-04
-  - CA-SS-06
-  - CA-SS-09
-  - BE-SS-02
-  - UN-SS-07
-  - 🇺🇸_美国_youtube@资源分享师_484
-  - 🇨🇦_加拿大_youtube@资源分享师_569
-  - 🇨🇦_加拿大_youtube@资源分享师_571
-  - CA-SS-07
+  - 🇬🇧_英国_youtube@资源分享师_210
+  - 🇻🇳 越南 | VNM
   - BE-SS-05
-  - DE-SS-37
-  - 🇨🇦_加拿大_youtube@资源分享师_570
-  - UN-SS-35
-  - 🇨🇦_加拿大_youtube@资源分享师_568
-  - 🇬🇧_英国_youtube@资源分享师_143
-  - 🇺🇸_美国_youtube@资源分享师_480
-  - IT-SS-55
-  - SE-SS-08
-  - 🇪🇸_西班牙_youtube@资源分享师_533
-  - 🇪🇸_西班牙_youtube@资源分享师_367
-  - 🇺🇸_美国_youtube@资源分享师_650
-  - 🇺🇸_美国_youtube@资源分享师_483
+  - BE-SS-01
+  - 🇬🇧_英国_youtube@资源分享师_48
+  - 🇬🇧_英国_youtube@资源分享师_651
+  - 🇨🇦_加拿大_youtube@资源分享师_582
   - SE-SS-04
-  - '🇩🇪 德国 | DEU #16'
-  - 🇺🇸_美国_youtube@资源分享师_482
-  - US-SS-21
+  - DE-SS-06
+  - UN-SS-32
+  - DE-SS-37
+  - UN-SS-35
+  - 🇬🇧_英国_youtube@资源分享师_74
+  - SE-SS-08
+  - BE-SS-02
+  - 🇨🇦_加拿大_youtube@资源分享师_255
+  - 🇬🇧_英国_youtube@资源分享师_532
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_224
+  - 🇬🇧_英国_youtube@资源分享师_647
+  - CA-SS-04
+  - CA-SS-15
+  - CA-SS-06
+  - 🇨🇦_加拿大_youtube@资源分享师_571
+  - 🇨🇦_加拿大_youtube@资源分享师_569
+  - 🇨🇦_加拿大_youtube@资源分享师_579
+  - 🇩🇪DE_26|1.1MB/s
+  - CA-SS-03
+  - 🇩🇪_德国_youtube@资源分享师_43
+  - UN-SS-03
+  - 🇨🇦_加拿大_youtube@资源分享师_568
+  - DE-SS-23
+  - DE-SS-26
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 🇩🇪DE_326|566KB/s|F003-260618 [1ae6b8735b
-  - 🇺🇦_乌克兰_youtube@资源分享师_28
-  - 🇺🇸_美国_youtube@资源分享师_165
-  - 🇪🇸_西班牙_youtube@资源分享师_638
-  - UN-SS-37
-  - IT-SS-127
-  - US-SS-12
-  - 🇲🇽_墨西哥_youtube@资源分享师_628
+  - 🇩🇪_德国_youtube@资源分享师_56
+  - 🇺🇸_美国_youtube@资源分享师_480
+  - DE-SS-35
+  - 🇨🇦_加拿大_youtube@资源分享师_570
+  - 🇩🇪_德国_youtube@资源分享师_632
+  - 🇬🇧_英国_youtube@资源分享师_634
   - 🇫🇷FR_1|1.3MB/s
+  - 'https://a*******9.com #2'
+  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_165
   - 🇺🇸US_22|1.6MB/s
   - 🇺🇸US_24|1.5MB/s
-  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_141
+  - 🇺🇸_美国_youtube@资源分享师_194
   - 🇺🇸US_23|1.6MB/s
-  - 🇺🇸US_22|1.2MB/s
-  - 🇺🇸US_19|1.1MB/s
-  - youtube@资源分享师_190
-  - 🇺🇸_美国_youtube@资源分享师_144
-  - 'https://a*******9.com #2'
-  - 🇺🇸_美国_youtube@资源分享师_16
-  - 🇺🇦_乌克兰_youtube@资源分享师_71
-  - 🇬🇧_英国_youtube@资源分享师_32
+  - 🇺🇸_美国_youtube@资源分享师_439
+  - 🇺🇸_美国_youtube@资源分享师_133
+  - 🇺🇸_美国_youtube@资源分享师_151
+  - 🇺🇸_美国_youtube@资源分享师_633
   - 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
-  - 🇨🇭CH_1|1.2MB/s
-  - SE-SS-01
-  - DE-SS-42
-  - 🇩🇪_德国_youtube@资源分享师_333
+  - 🇺🇸US_19|1.1MB/s
 - name: ⚡ 高带宽节点
   type: url-test
   proxies:
   - 🇫🇷FR_1|1.3MB/s
+  - 'https://a*******9.com #2'
+  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_165
+  - UN-SS-12
   - 🇺🇸US_22|1.6MB/s
   - 🇺🇸US_24|1.5MB/s
-  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_512
+  - 🇺🇸_美国_youtube@资源分享师_141
+  - 🇺🇸_美国_youtube@资源分享师_194
   - 🇺🇸US_23|1.6MB/s
-  - 🇺🇸US_22|1.2MB/s
-  - 🇺🇸US_19|1.1MB/s
-  - youtube@资源分享师_190
-  - 🇺🇸_美国_youtube@资源分享师_144
-  - 'https://a*******9.com #2'
-  - 🇺🇸_美国_youtube@资源分享师_16
-  - 🇺🇦_乌克兰_youtube@资源分享师_71
-  - 🇬🇧_英国_youtube@资源分享师_32
-  - DE-SS-05
+  - 🇺🇸_美国_youtube@资源分享师_439
+  - 🇺🇸_美国_youtube@资源分享师_635
+  - 🇺🇸_美国_youtube@资源分享师_133
+  - 🇺🇸_美国_youtube@资源分享师_151
+  - 🇺🇸_美国_youtube@资源分享师_161
+  - 🇺🇸_美国_youtube@资源分享师_633
   - 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
-  - 🇨🇭CH_1|1.2MB/s
-  - 🇬🇧_英国_youtube@资源分享师_47
-  - SE-SS-01
-  - DE-SS-42
-  - 🇩🇪_德国_youtube@资源分享师_333
+  - US-SS-13
+  - 🇺🇸US_19|1.1MB/s
   url: https://cp.cloudflare.com/generate_204
   interval: 600
   tolerance: 150
 - name: 🇺🇸 美国节点
   type: url-test
   proxies:
-  - 🇺🇸_美国_youtube@资源分享师_161
-  - US-SS-13
-  - 🇺🇸_美国_youtube@资源分享师_633
-  - 🇺🇸_美国_youtube@资源分享师_635
   - 🇺🇸_美国_youtube@资源分享师_481
-  - 🇺🇸_美国_youtube@资源分享师_484
+  - US-SS-13
+  - 🇺🇸_美国_youtube@资源分享师_635
+  - 🇺🇸_美国_youtube@资源分享师_512
+  - 🇺🇸_美国_youtube@资源分享师_161
   - 🇺🇸_美国_youtube@资源分享师_480
-  - 🇺🇸_美国_youtube@资源分享师_650
-  - 🇺🇸_美国_youtube@资源分享师_483
-  - 🇺🇸_美国_youtube@资源分享师_482
-  - US-SS-21
   - 🇺🇸_美国_youtube@资源分享师_165
-  - US-SS-12
   - 🇺🇸US_22|1.6MB/s
   - 🇺🇸US_24|1.5MB/s
+  - 🇺🇸_美国_youtube@资源分享师_141
+  - 🇺🇸_美国_youtube@资源分享师_194
   - 🇺🇸US_23|1.6MB/s
-  - 🇺🇸US_22|1.2MB/s
+  - 🇺🇸_美国_youtube@资源分享师_439
+  - 🇺🇸_美国_youtube@资源分享师_133
+  - 🇺🇸_美国_youtube@资源分享师_151
+  - 🇺🇸_美国_youtube@资源分享师_633
   - 🇺🇸US_19|1.1MB/s
-  - 🇺🇸_美国_youtube@资源分享师_144
-  - 🇺🇸_美国_youtube@资源分享师_16
-  url: https://cp.cloudflare.com/generate_204
-  interval: 300
-  tolerance: 50
-- name: 🇹🇼 台湾节点
-  type: url-test
-  proxies:
-  - TW-ANYTLS-01
-  - 🇹🇼 台湾3|@ripaojiedian
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇬🇧 英国节点
   type: url-test
   proxies:
-  - 🇬🇧_英国_youtube@资源分享师_516
-  - 🇬🇧_英国_youtube@资源分享师_647
-  - 🇬🇧_英国_youtube@资源分享师_517
-  - 🇬🇧_英国_youtube@资源分享师_515
-  - 🇬🇧_英国_youtube@资源分享师_74
-  - 🇬🇧_英国_youtube@资源分享师_47
   - 🇬🇧_英国_youtube@资源分享师_50
-  - 🇬🇧_英国_youtube@资源分享师_93
   - 🇬🇧_英国_youtube@资源分享师_143
-  - 🇬🇧_英国_youtube@资源分享师_32
+  - 🇬🇧_英国_youtube@资源分享师_515
+  - 🇬🇧_英国_youtube@资源分享师_516
+  - 🇬🇧_英国_youtube@资源分享师_171
+  - 🇬🇧_英国_youtube@资源分享师_93
+  - 🇬🇧_英国_youtube@资源分享师_210
+  - 🇬🇧_英国_youtube@资源分享师_48
+  - 🇬🇧_英国_youtube@资源分享师_651
+  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇬🇧_英国_youtube@资源分享师_532
+  - 🇬🇧_英国_youtube@资源分享师_647
+  - 🇬🇧_英国_youtube@资源分享师_634
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇩🇪 德国节点
   type: url-test
   proxies:
-  - DE-SS-05
-  - 🇩🇪DE_8|1.2MB/s
-  - DE-SS-37
-  - '🇩🇪 德国 | DEU #16'
-  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 🇩🇪DE_326|566KB/s|F003-260618 [1ae6b8735b
-  - 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
+  - DE-SS-19
+  - 🇩🇪DE_19|1.5MB/s
   - DE-SS-42
-  - 🇩🇪_德国_youtube@资源分享师_333
+  - DE-SS-05
+  - DE-SS-06
+  - DE-SS-37
+  - 🇩🇪DE_26|1.1MB/s
+  - 🇩🇪_德国_youtube@资源分享师_43
+  - DE-SS-23
+  - DE-SS-26
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  - 🇩🇪_德国_youtube@资源分享师_56
+  - DE-SS-35
+  - 🇩🇪_德国_youtube@资源分享师_632
+  - 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4748,15 +4690,17 @@ proxy-groups:
 - name: 🇨🇦 加拿大节点
   type: url-test
   proxies:
-  - CA-SS-14
+  - 🇨🇦_加拿大_youtube@资源分享师_582
+  - 🇨🇦_加拿大_youtube@资源分享师_255
   - CA-SS-04
+  - CA-SS-15
   - CA-SS-06
-  - CA-SS-09
-  - 🇨🇦_加拿大_youtube@资源分享师_569
   - 🇨🇦_加拿大_youtube@资源分享师_571
-  - CA-SS-07
-  - 🇨🇦_加拿大_youtube@资源分享师_570
+  - 🇨🇦_加拿大_youtube@资源分享师_569
+  - 🇨🇦_加拿大_youtube@资源分享师_579
+  - CA-SS-03
   - 🇨🇦_加拿大_youtube@资源分享师_568
+  - 🇨🇦_加拿大_youtube@资源分享师_570
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4764,31 +4708,21 @@ proxy-groups:
   type: url-test
   proxies:
   - CH-SS-01
-  - 🇨🇭CH_3|1.7MB/s
+  - UN-SS-09
+  - 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  - UN-SS-12
   - CH-SS-05
-  - 🇨🇭CH_10|1011KB/s
-  - 🇺🇦_乌克兰_youtube@资源分享师_295
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_587
-  - SE-SS-06
-  - BE-SS-02
-  - UN-SS-07
+  - 🇻🇳 越南 | VNM
   - BE-SS-05
-  - UN-SS-35
-  - IT-SS-55
-  - SE-SS-08
-  - 🇪🇸_西班牙_youtube@资源分享师_533
-  - 🇪🇸_西班牙_youtube@资源分享师_367
+  - BE-SS-01
   - SE-SS-04
-  - 🇺🇦_乌克兰_youtube@资源分享师_28
-  - 🇪🇸_西班牙_youtube@资源分享师_638
-  - UN-SS-37
-  - IT-SS-127
-  - 🇲🇽_墨西哥_youtube@资源分享师_628
-  - youtube@资源分享师_190
+  - UN-SS-32
+  - UN-SS-35
+  - SE-SS-08
+  - BE-SS-02
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_224
+  - UN-SS-03
   - 'https://a*******9.com #2'
-  - 🇺🇦_乌克兰_youtube@资源分享师_71
-  - 🇨🇭CH_1|1.2MB/s
-  - SE-SS-01
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4809,7 +4743,6 @@ proxy-groups:
   proxies:
   - 🚀 节点选择
   - 🇺🇸 美国节点
-  - 🇹🇼 台湾节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
   - 🇫🇷 法国节点
@@ -4822,84 +4755,81 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - 🇹🇼 台湾3|@ripaojiedian
-  - 🇺🇸_美国_youtube@资源分享师_161
-  - 🇺🇸_美国_youtube@资源分享师_633
-  - 🇬🇧_英国_youtube@资源分享师_516
-  - 🇺🇸_美国_youtube@资源分享师_635
-  - 🇬🇧_英国_youtube@资源分享师_647
-  - 🇬🇧_英国_youtube@资源分享师_517
   - 🇺🇸_美国_youtube@资源分享师_481
-  - 🇬🇧_英国_youtube@资源分享师_515
-  - 🇬🇧_英国_youtube@资源分享师_74
-  - 🇩🇪DE_8|1.2MB/s
-  - 🇬🇧_英国_youtube@资源分享师_47
+  - 🇩🇪DE_19|1.5MB/s
+  - 🇺🇸_美国_youtube@资源分享师_635
+  - 🇺🇸_美国_youtube@资源分享师_512
   - 🇬🇧_英国_youtube@资源分享师_50
-  - 🇬🇧_英国_youtube@资源分享师_93
-  - 🇺🇸_美国_youtube@资源分享师_484
   - 🇬🇧_英国_youtube@资源分享师_143
-  - 🇺🇸_美国_youtube@资源分享师_480
-  - 🇺🇸_美国_youtube@资源分享师_650
-  - 🇺🇸_美国_youtube@资源分享师_483
-  - '🇩🇪 德国 | DEU #16'
-  - 🇺🇸_美国_youtube@资源分享师_482
+  - 🇬🇧_英国_youtube@资源分享师_515
+  - 🇬🇧_英国_youtube@资源分享师_516
+  - 🇬🇧_英国_youtube@资源分享师_171
+  - 🇺🇸_美国_youtube@资源分享师_161
+  - 🇬🇧_英国_youtube@资源分享师_93
+  - 🇬🇧_英国_youtube@资源分享师_210
+  - 🇬🇧_英国_youtube@资源分享师_48
+  - 🇬🇧_英国_youtube@资源分享师_651
+  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇬🇧_英国_youtube@资源分享师_532
+  - 🇬🇧_英国_youtube@资源分享师_647
+  - 🇩🇪DE_26|1.1MB/s
+  - 🇩🇪_德国_youtube@资源分享师_43
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 🇩🇪DE_326|566KB/s|F003-260618 [1ae6b8735b
-  - 🇺🇸_美国_youtube@资源分享师_165
+  - 🇩🇪_德国_youtube@资源分享师_56
+  - 🇺🇸_美国_youtube@资源分享师_480
+  - 🇩🇪_德国_youtube@资源分享师_632
+  - 🇬🇧_英国_youtube@资源分享师_634
   - 🇫🇷FR_1|1.3MB/s
+  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_165
   - 🇺🇸US_22|1.6MB/s
   - 🇺🇸US_24|1.5MB/s
-  - 🇫🇷FR_1|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_141
+  - 🇺🇸_美国_youtube@资源分享师_194
   - 🇺🇸US_23|1.6MB/s
-  - 🇺🇸US_22|1.2MB/s
-  - 🇺🇸US_19|1.1MB/s
-  - 🇺🇸_美国_youtube@资源分享师_144
-  - 🇺🇸_美国_youtube@资源分享师_16
-  - 🇬🇧_英国_youtube@资源分享师_32
+  - 🇺🇸_美国_youtube@资源分享师_439
+  - 🇺🇸_美国_youtube@资源分享师_133
+  - 🇺🇸_美国_youtube@资源分享师_151
+  - 🇺🇸_美国_youtube@资源分享师_633
   - 🇩🇪DE_264|364KB/s|M003-260806 [1dd3cfe917
-  - 🇩🇪_德国_youtube@资源分享师_333
-  - TW-ANYTLS-01
-  - US-SS-13
+  - 🇺🇸US_19|1.1MB/s
   - CH-SS-01
-  - 🇨🇭CH_3|1.7MB/s
+  - DE-SS-19
+  - UN-SS-09
+  - US-SS-13
+  - 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  - UN-SS-12
+  - DE-SS-42
   - CH-SS-05
   - DE-SS-05
-  - 🇨🇭CH_10|1011KB/s
-  - 🇺🇦_乌克兰_youtube@资源分享师_295
-  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_587
-  - SE-SS-06
-  - CA-SS-14
-  - CA-SS-04
-  - CA-SS-06
-  - CA-SS-09
-  - BE-SS-02
-  - UN-SS-07
-  - 🇨🇦_加拿大_youtube@资源分享师_569
-  - 🇨🇦_加拿大_youtube@资源分享师_571
-  - CA-SS-07
+  - 🇻🇳 越南 | VNM
   - BE-SS-05
-  - DE-SS-37
-  - 🇨🇦_加拿大_youtube@资源分享师_570
-  - UN-SS-35
-  - 🇨🇦_加拿大_youtube@资源分享师_568
-  - IT-SS-55
-  - SE-SS-08
-  - 🇪🇸_西班牙_youtube@资源分享师_533
-  - 🇪🇸_西班牙_youtube@资源分享师_367
+  - BE-SS-01
+  - 🇨🇦_加拿大_youtube@资源分享师_582
   - SE-SS-04
-  - US-SS-21
-  - 🇺🇦_乌克兰_youtube@资源分享师_28
-  - 🇪🇸_西班牙_youtube@资源分享师_638
-  - UN-SS-37
-  - IT-SS-127
-  - US-SS-12
-  - 🇲🇽_墨西哥_youtube@资源分享师_628
-  - youtube@资源分享师_190
+  - DE-SS-06
+  - UN-SS-32
+  - DE-SS-37
+  - UN-SS-35
+  - SE-SS-08
+  - BE-SS-02
+  - 🇨🇦_加拿大_youtube@资源分享师_255
+  - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_224
+  - CA-SS-04
+  - CA-SS-15
+  - CA-SS-06
+  - 🇨🇦_加拿大_youtube@资源分享师_571
+  - 🇨🇦_加拿大_youtube@资源分享师_569
+  - 🇨🇦_加拿大_youtube@资源分享师_579
+  - CA-SS-03
+  - UN-SS-03
+  - 🇨🇦_加拿大_youtube@资源分享师_568
+  - DE-SS-23
+  - DE-SS-26
+  - DE-SS-35
+  - 🇨🇦_加拿大_youtube@资源分享师_570
   - 'https://a*******9.com #2'
-  - 🇺🇦_乌克兰_youtube@资源分享师_71
-  - 🇨🇭CH_1|1.2MB/s
-  - SE-SS-01
-  - DE-SS-42
 - name: 🔍 谷歌专线
   type: url-test
   url: https://www.google.com/generate_204
@@ -4912,7 +4842,6 @@ proxy-groups:
   - ⚡ 高带宽节点
   - 🚀 节点选择
   - 🇺🇸 美国节点
-  - 🇹🇼 台湾节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
   - 🇫🇷 法国节点
@@ -4927,7 +4856,6 @@ proxy-groups:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🇺🇸 美国节点
-  - 🇹🇼 台湾节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
   - 🇫🇷 法国节点
@@ -4941,7 +4869,6 @@ proxy-groups:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🇺🇸 美国节点
-  - 🇹🇼 台湾节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
   - 🇫🇷 法国节点
@@ -4969,7 +4896,6 @@ proxy-groups:
   - ♻️ 自动选择
   - 🎯 全球直连
   - 🇺🇸 美国节点
-  - 🇹🇼 台湾节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
   - 🇫🇷 法国节点
