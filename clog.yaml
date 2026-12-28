@@ -1,5 +1,5 @@
 # 由 fetch_validate.py 自动生成 —— 节点经过内核真实握手验证
-# 生成时间 2026-12-28 17:45:10  可用节点 64 个
+# 生成时间 2026-12-28 23:45:31  可用节点 63 个
 mixed-port: 7890
 allow-lan: false
 bind-address: '*'
@@ -3684,110 +3684,99 @@ rules:
 - DOMAIN-SUFFIX,picjs.xyz,🚀 节点选择
 - MATCH,🐟 漏网之鱼
 proxies:
-- name: 🇨🇦CA_3|2.1MB/s
-  server: 187.55.33.19
-  port: 824
-  type: vless
-  uuid: d8b42cd5-b149-4356-9e61-111111111111
-  tls: false
-  udp: true
-  network: tcp
-- name: 🇨🇦CA_2|2.4MB/s
-  server: 187.55.33.19
-  port: 837
-  type: vless
-  uuid: d8b42cd5-b149-4356-9e61-444444444444
-  tls: false
-  udp: true
-  network: tcp
-- name: 🇩🇪DE_11|3.9MB/s
-  server: 89.163.239.238
-  port: 8444
-  type: hysteria2
-  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
-  udp: true
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 3EVwb0oCVHdstdqF
-- name: GB-SS-01
-  type: ss
-  server: 188.221.79.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇳🇱 荷兰 | NLD 3 #2'
-  server: 79.182.39.16
+- name: 🇭🇰HK_1|3.4MB/s
+  server: 187.53.85.68
   port: 443
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 02c08d5c-cbf3-425e-a37f-845b9345862d
   tls: true
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    host: e60833x.nl7.h1clayd.click
-    mode: auto
   udp: true
+  sni: www.bing.com
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: tcp
+  packet-encoding: xudp
+  reality-opts:
+    public-key: q-T660owqukbjNQ7Jo53DOupmowMRN85gn6I53uMwB4
+    short-id: 62a8437a122fed
 - type: vless
-  name: 🇬🇧_英国_youtube@资源分享师_74
-  server: 194.164.31.175
+  name: 🇲🇾_马来西亚_youtube@资源分享师_92
+  server: 104.233.251.177
   port: 443
-  uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
+  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: apple.com
-  sni: apple.com
+  servername: www.17173.com
+  sni: www.17173.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
-    short-id: a8f46df4
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
   _src: ZYFXS/资源分享师
-- name: SG-VLESS-04
-  type: vless
-  server: 129.150.32.12
-  port: 20499
-  udp: true
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  network: ws
-  tls: false
-  servername: 129.150.32.12
-  client-fingerprint: chrome
-  host: 129.150.32.12
-- name: SG-VLESS-01
-  type: vless
-  server: 129.150.32.12
-  port: 8443
-  udp: true
-  uuid: 9aabc7ec-8e03-4474-adaa-138c85ea9009
-  network: ws
-  tls: false
-  servername: 129.150.32.12
-  client-fingerprint: chrome
-  host: 129.150.32.12
-- name: 美国 012
-  type: vless
-  network: ws
-  server: imaginary-warren.video-streams.org
+- type: vless
+  name: 🇯🇵_日本_youtube@资源分享师_89
+  server: 172.81.96.4
   port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: imaginary-warren.video-streams.org
+  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  _src: ZYFXS/资源分享师
+- name: SG-VLESS-02
+  type: vless
+  server: 138.2.102.168
+  port: 45119
+  udp: true
+  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
+  network: ws
+  tls: false
+  servername: 138.2.102.168
+  client-fingerprint: chrome
+  host: 138.2.102.168
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_50
+  server: de2.lalibobi.online
+  port: 443
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: rheinmode.rtxownerez.com
+  sni: rheinmode.rtxownerez.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  _src: ZYFXS/资源分享师
+- name: US 🇺🇸 | @Raydikalx | DFD483
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  type: vless
+  uuid: ecbc4229-e8d3-4607-8f02-fd592c9a0743
   tls: true
   udp: true
+  sni: adheres-scruple.quick-cdn.net
+  servername: adheres-scruple.quick-cdn.net
   client-fingerprint: chrome
+  network: ws
+  alpn:
+  - http/1.1
   ws-opts:
-    headers:
-      Host: imaginary-warren.video-streams.org
     path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_31
+  name: 🇺🇸_美国_youtube@资源分享师_68
   server: piracy-android.video-streams.org
   port: 443
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
@@ -3805,24 +3794,25 @@ proxies:
     headers:
       Host: piracy-android.video-streams.org
   _src: ZYFXS/资源分享师
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇪🇪EE_1|1.0MB/s
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_59
+  name: 🇺🇸_美国_youtube@资源分享师_56
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  sni: barbered-mattocks.video-streams.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_42
   server: sparkling-gadabout.quick-cdn.net
   port: 443
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
@@ -3831,13 +3821,101 @@ proxies:
   servername: sparkling-gadabout.quick-cdn.net
   sni: sparkling-gadabout.quick-cdn.net
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /ws
   _src: ZYFXS/资源分享师
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_42
+  name: 🇺🇸_美国_youtube@资源分享师_15
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  uuid: ec337945-870f-42f0-bda0-84fa67d0f0e3
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  sni: barbered-mattocks.video-streams.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_54
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  sni: adheres-scruple.quick-cdn.net
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_71
+  server: anecdotal-part.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: anecdotal-part.video-streams.org
+  sni: anecdotal-part.video-streams.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_41
+  server: 151.101.65.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  sni: barbered-mattocks.video-streams.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+  _src: ZYFXS/资源分享师
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇵🇱PL_1|1.4MB/s
+  network: xhttp
+  port: 2053
+  server: 179.253.95.188
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 932fc3dd-5fb7-439b-8a2f-22280fdcea86
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- type: vless
+  name: '🇺🇸_美国_youtube@资源分享师_42 #2'
   server: 151.101.129.242
   port: 443
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
@@ -3853,174 +3931,113 @@ proxies:
     headers:
       Host: joyfuller-altruists.quick-cdn.net
   _src: ZYFXS/资源分享师
-- name: 🇺🇸US_3|2.7MB/s
-  server: barbered-mattocks.video-streams.org
-  port: 443
+- name: 美国 012
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  udp: true
-  sni: barbered-mattocks.video-streams.org
-  servername: barbered-mattocks.video-streams.org
-  client-fingerprint: chrome
   network: ws
-  packet-encoding: xudp
-  ws-opts:
-    path: /ws
-    headers:
-      Host: barbered-mattocks.video-streams.org
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇳🇱NL_13|1.3MB/s
-  network: xhttp
+  server: imaginary-warren.video-streams.org
   port: 443
-  server: 196.240.6.128
-  servername: bc28780a.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  xhttp-opts:
-    mode: auto
-    path: /
-  xudp: true
-- name: US 🇺🇸 | @Raydikalx | C16935
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  type: vless
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  servername: imaginary-warren.video-streams.org
   tls: true
   udp: true
-  sni: adheres-scruple.quick-cdn.net
-  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: imaginary-warren.video-streams.org
+    path: /ws
+- type: vless
+  name: 🇸🇪_瑞典_youtube@资源分享师_24
+  server: sw3.abyssguard.online
+  port: 8443
+  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: sw3.abyssguard.online
+  sni: sw3.abyssguard.online
+  skip-cert-verify: false
+  client-fingerprint: qq
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_98
+  server: 137.175.6.37
+  port: 443
+  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇨🇦CA_1|2.5MB/s
-  server: 66.70.179.198
-  port: 8444
-  type: hysteria2
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  udp: true
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-- name: 🇭🇰_香港_youtube@资源分享师_461
-  type: vless
-  server: 216.23.109.92
-  port: 38250
-  uuid: 48ae9b17-8fdb-4a09-beeb-b1a39a55f02f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.cloudflare.com
   reality-opts:
-    public-key: chcDkcLEUkgpW86BSdk83zr_AVB6hPOpRF5VHkEQSzE
-    short-id: 21a017f6
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
   _src: ZYFXS/资源分享师
-- name: 🇳🇱NL_2|1.2MB/s
-  server: api.ferrin.uk
+- type: vless
+  name: 🇨🇱_智利_youtube@资源分享师_82
+  server: 130.94.104.132
   port: 443
-  type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  tls: true
-  udp: true
-  sni: bc28780a.ferrin.uk
-  servername: bc28780a.ferrin.uk
-  client-fingerprint: chrome
-  network: xhttp
-  alpn:
-  - h2
-  packet-encoding: xudp
-  ws-opts:
-    path: /
-- name: EE 🇪🇪 | @Raydikalx | C90464
-  server: 144.31.34.176
-  port: 443
-  type: vless
-  uuid: da2eb7cb-3d82-597a-80de-ddde254f8b0e
-  tls: true
-  udp: true
-  sni: e6.cookiesvpn.top
-  servername: e6.cookiesvpn.top
+  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
+  udp: true
+  tls: true
+  servername: www.ubuntu.com
+  sni: www.ubuntu.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   reality-opts:
-    public-key: aOSsn0B4042rLVuAjStrz6tpQDVwqtQ619j9FO7t120
-    short-id: 8f014b41474a5b8f
-- name: '🇩🇪 德国 | DEU 9 #2'
-  server: 196.240.5.36
+    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
+    short-id: fc3c7dcee5b06c3b
+  _src: ZYFXS/资源分享师
+- name: '🇵🇱 波兰 | POL #2'
+  server: 82.41.188.145
   port: 443
   type: vless
-  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
   tls: true
-  alpn:
-  - h2
-  servername: 3617be38.ferrin.uk
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /fi
-    mode: stream-one
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
   udp: true
-- name: '🇺🇸 美国 | USA 7 #2'
-  server: 121.127.34.133
+- alpn:
+  - h3
+  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  down: 200
+  name: 🇳🇱 荷兰 | NLD 6
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.94
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  udp: true
+  up: 100
+- type: vless
+  name: 🇳🇱_荷兰_youtube@资源分享师_59
+  server: 82.41.188.246
   port: 443
-  type: vless
-  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
-    short-id: 1008dc7c
-  servername: addons.mozilla.org
+  servername: b555a3t.de17.hopnode.icu
+  sni: b555a3t.de17.hopnode.icu
+  skip-cert-verify: false
   client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: ProxyPool | 🇺🇸 美国 | USA
-  server: 140.248.145.242
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  alpn:
-  - http/1.1
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | E43AA5
-  server: 140.248.149.242
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  tls: true
-  udp: true
-  sni: piracy-android.video-streams.org
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  network: ws
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇳🇱 荷兰 | NLD
+  reality-opts:
+    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
+    short-id: d27691e9594ce748
+  _src: ZYFXS/资源分享师
+- name: 🇳🇱 荷兰 | NLD 3
   server: 164.37.224.249
   port: 443
   type: vless
@@ -4042,10 +4059,10 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 7
-  port: 25673
+  name: 🇺🇸 美国 | USA 18
+  port: 25671
   protocol: udp
-  server: 137.175.82.44
+  server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
@@ -4054,40 +4071,30 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 20
+  down: 55
   name: 🇺🇸 美国 | USA 11
-  port: 20022
+  port: 25673
   protocol: udp
-  server: 137.175.82.43
+  server: 137.175.82.44
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 20
-- name: '🇩🇪 德国 | DEU 17 #2'
-  server: de2.lalibobi.online
+  up: 11
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: xhttp
   port: 443
-  type: vless
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  server: 177.3.254.154
+  servername: vector.yoopiyo.ru
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  servername: rheinmode.rtxownerez.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: HK-VLESS-01
   type: vless
-  server: 202.85.53.7
-  port: 48826
   udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  network: ws
-  tls: false
-  servername: 202.85.53.7
-  client-fingerprint: chrome
-  host: 202.85.53.7
+  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
+  xhttp-opts:
+    host: vector.yoopiyo.ru
+    mode: packet-up
+    path: /api/cart/sync/
+    sc-max-each-post-bytes: 262144
 - name: US 🇺🇸 | @Raydikalx | 2DCEAC
   server: 151.101.1.242
   port: 443
@@ -4097,115 +4104,47 @@ proxies:
   udp: true
   sni: anecdotal-part.video-streams.org
   servername: anecdotal-part.video-streams.org
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /ws
     headers:
       Host: anecdotal-part.video-streams.org
-- name: '🇨🇭 瑞士 | CHE #2'
-  server: 178.83.209.160
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: '🇳🇱 荷兰 | NLD 4 #2'
-  server: 172.233.38.94
-  port: 47751
-  type: hysteria2
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  sni: api.push.apple.com
-  up: 100
-  down: 200
-  skip-cert-verify: true
-  alpn:
-  - h3
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  udp: true
-- name: ProxyPool | 🇺🇸 美国 | USA 2
-  server: 137.175.82.41
-  port: 25672
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: SG-VLESS-02
-  type: vless
-  server: 158.178.234.195
-  port: 443
-  udp: true
-  uuid: 0ccb7a76-374b-49e7-a50e-b5359149055d
-  network: ws
-  tls: false
-  servername: 158.178.234.195
-  client-fingerprint: chrome
-  host: 158.178.234.195
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_18|1.2MB/s
-  password: dongtaiwang.com
-  port: 25671
-  server: 137.175.82.42
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇨🇦CA_4|1.8MB/s
-  server: 187.55.33.19
-  port: 825
-  type: vless
-  uuid: d8b42cd5-b149-4356-9e61-111111111111
-  tls: false
-  udp: true
-  network: tcp
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 50
-  name: 🇺🇸 美国 | USA 8
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 10
-- name: US 🇺🇸 | @Raydikalx | 09DEF8
-  server: anecdotal-part.video-streams.org
+- name: US 🇺🇸 | @Raydikalx | FBD9C8
+  server: bounded-crammed.video-streams.org
   port: 443
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 6f46fe49-9692-4e74-bfd0-5515fc677963
   tls: true
   udp: true
-  sni: anecdotal-part.video-streams.org
-  servername: anecdotal-part.video-streams.org
+  sni: bounded-crammed.video-streams.org
+  servername: bounded-crammed.video-streams.org
   client-fingerprint: chrome
   network: ws
+  alpn:
+  - http/1.1
   ws-opts:
     path: /ws
     headers:
-      Host: anecdotal-part.video-streams.org
+      Host: bounded-crammed.video-streams.org
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_04
+  server: 179.253.95.154
+  port: 2053
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+  udp: true
+  tls: true
+  servername: streamlive.portal-guard.com
+  sni: streamlive.portal-guard.com
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  _src: ZYFXS/资源分享师
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -4221,41 +4160,376 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_09
+  server: joyfuller-altruists.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: joyfuller-altruists.quick-cdn.net
+  sni: joyfuller-altruists.quick-cdn.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+  _src: ZYFXS/资源分享师
+- name: SG-VLESS-04
+  type: vless
+  server: 129.150.32.12
+  port: 8443
+  udp: true
+  uuid: 9aabc7ec-8e03-4474-adaa-138c85ea9009
+  network: ws
+  tls: false
+  servername: 129.150.32.12
+  client-fingerprint: chrome
+  host: 129.150.32.12
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇳🇱NL_2|1.2MB/s
+  network: xhttp
+  port: 443
+  server: api.ferrin.uk
+  servername: bc28780a.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  xhttp-opts:
+    mode: auto
+    path: /
+  xudp: true
+- name: 🇨🇦 US 🇺🇸 | @Raydikalx | 23CA37
+  server: 151.101.193.242
+  port: 443
+  type: vless
+  uuid: ba5a9aff-f007-4c36-b4d5-86c80102981c
+  tls: true
+  udp: true
+  sni: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_7|1.2MB/s
-  port: 35678
-  server: 204.202.24.20
+  down: '55'
+  name: 🇺🇸US_17|1.4MB/s
+  password: dongtaiwang.com
+  port: 25672
+  server: 137.175.82.41
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_46
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: guessable-turnpikes.cdn-content.com
+  sni: guessable-turnpikes.cdn-content.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+  _src: ZYFXS/资源分享师
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_22|1.6MB/s
+  port: 25671
+  server: 137.175.82.42
   skip-cert-verify: true
   type: hysteria
-  up: '100'
+  up: '11'
+  x-toolall-mihomo: true
+- auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  name: 🇩🇪 德国 | DEU 14
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  port: 8444
+  server: 89.163.239.238
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  udp: true
+  x-toolall-mihomo: true
+- name: US 🇺🇸 | @Raydikalx | 0A2A0D
+  server: piracy-android.video-streams.org
+  port: 443
+  type: vless
+  uuid: 81a12262-81a7-45dc-8157-a6abc0c0cda3
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  network: ws
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- type: vless
+  name: 🇧🇾_白俄罗斯_youtube@资源分享师_63
+  server: 134.17.14.124
+  port: 443
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  udp: true
+  tls: true
+  servername: byw-2.avito.business
+  sni: byw-2.avito.business
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/upload/8a3f1c5be24d2854
+    mode: stream-one
+  _src: ZYFXS/资源分享师
+- type: ss
+  name: 🇳🇱_荷兰_youtube@资源分享师_87
+  server: a-af9e58307eef.luivert.ir
+  port: 1443
+  password: 33aadf08aa19d63a9c341ffe27bdb027
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: ZYFXS/资源分享师
+- client-fingerprint: chrome
+  name: 🇵🇱PL_5|1.6MB/s
+  network: xhttp
+  port: 2053
+  server: 179.253.95.106
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: 🇫🇷 法国 | FRA
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: 20
+- client-fingerprint: firefox
+  name: '🇬🇧 英国 | GBR #2'
+  network: xhttp
+  port: 2053
+  server: 179.253.95.160
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+- name: 🇨🇦CA_1|2.5MB/s
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
   x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 5
-  port: 20022
+  down: 55
+  name: 🇫🇷 法国 | FRA 3
+  port: 24667
   protocol: udp
-  server: 38.174.184.194
+  server: 62.210.70.191
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 20
+  up: 11
+- name: SG-VLESS-01
+  type: vless
+  server: 158.178.234.195
+  port: 443
+  udp: true
+  uuid: 0ccb7a76-374b-49e7-a50e-b5359149055d
+  network: ws
+  tls: false
+  servername: 158.178.234.195
+  client-fingerprint: chrome
+  host: 158.178.234.195
+- type: vless
+  name: 🇰🇷_韩国_youtube@资源分享师_91
+  server: 107.149.126.51
+  port: 443
+  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  _src: ZYFXS/资源分享师
+- client-fingerprint: ios
+  name: '🇮🇷 伊朗 | IRN #1'
+  network: tcp
+  port: 443
+  server: v5p.sabermusic.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  ws-opts:
+    headers:
+      Host: v5p.sabermusic.ir
+    path: /
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_4|1.1MB/s
-  port: 35678
-  server: 204.202.24.22
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇫🇷FR_4|1.2MB/s
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
   skip-cert-verify: true
   type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
+  up: 11
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_18
+  server: 151.101.161.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  sni: barbered-mattocks.video-streams.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+  _src: ZYFXS/资源分享师
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #3'
+  network: ws
+  port: 443
+  server: 146.75.37.242
+  servername: joyfuller-altruists.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+    path: /ws
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇳🇱NL_8|1.2MB/s
+  network: xhttp
+  port: 443
+  server: 196.240.5.35
+  servername: bc28780a.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  xhttp-opts:
+    mode: auto
+    path: /
+  xudp: true
+- type: vless
+  name: 🇪🇪_爱沙尼亚_youtube@资源分享师_26
+  server: 132.243.65.220
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+  sni: ee3.relayhub.icu
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇸🇬_新加坡_youtube@资源分享师_97
+  server: 46.250.231.137
+  port: 443
+  uuid: 34e9c1d1-46ff-4561-bb56-4eafa8d3f195
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.ubuntu.com
+  sni: www.ubuntu.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE
+    short-id: d073dd2e8fded097
+  _src: ZYFXS/资源分享师
+- type: vless
+  name: 🇭🇰_香港_youtube@资源分享师_21
+  server: 191.223.39.187
+  port: 443
+  uuid: 0a034113-6615-4dd2-bdd0-03b4624bf3d3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  _src: ZYFXS/资源分享师
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -4272,241 +4546,17 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: 🇺🇸US_2|1.1MB/s
+  auth_str: dongtaiwang.com
+  down: 100
+  name: 🇺🇸 美国 | USA 13
   port: 35678
   protocol: udp
-  server: 204.202.24.21
+  server: 204.202.24.20
   skip-cert-verify: true
-  sni: www.bing.com
   type: hysteria
-  up: 20 Mbps
+  udp: true
+  up: 100
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 10
-  port: 25671
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇨🇦CA_5|1.6MB/s
-  server: 89.207.179.114
-  port: 837
-  type: vless
-  uuid: d8b42cd5-b149-4356-9e61-444444444444
-  tls: false
-  udp: true
-  network: tcp
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_22|1.6MB/s
-  port: 25671
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: '🇺🇸 美国 | USA 5 #2'
-  server: 137.175.82.44
-  port: 20022
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_17|1.4MB/s
-  password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 9
-  port: 11008
-  protocol: udp
-  server: 38.6.222.131
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- name: 🇵🇱 波兰 | POL
-  server: 82.41.188.145
-  port: 443
-  type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  tls: true
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /6f05d6ead046
-    host: 5852aax.pl7.fernpath.top
-    mode: auto
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 4
-  port: 45678
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA 3
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
-  skip-cert-verify: true
-  type: hysteria
-  up: 11
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_36|1.3MB/s
-  network: ws
-  port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /ws
-  xudp: true
-- name: '🇳🇱 荷兰 | NLD #3'
-  server: 13.141.36.33
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl13.h1clayd.click
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA 2
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_17|1.1MB/s
-  password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.43
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷FR_4|1.3MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: 20
-- name: ProxyPool | 🇺🇸 美国 | USA 7
-  server: 38.6.222.132
-  port: 11008
-  type: hysteria
-  auth_str: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: SG-VLESS-03
-  type: vless
-  server: 138.2.102.168
-  port: 45119
-  udp: true
-  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
-  network: ws
-  tls: false
-  servername: 138.2.102.168
-  client-fingerprint: chrome
-  host: 138.2.102.168
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 2
-  port: 25674
-  protocol: udp
-  server: 38.174.184.195
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -4520,37 +4570,66 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇳🇱NL_20|1.7MB/s
-  network: xhttp
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_4|1.1MB/s
+  port: 35678
+  server: 204.202.24.22
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #8'
+  network: ws
   port: 443
-  server: 196.240.5.35
-  servername: bc28780a.ferrin.uk
+  server: 140.248.145.242
+  servername: piracy-android.video-streams.org
   tls: true
   type: vless
   udp: true
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  xhttp-opts:
-    mode: auto
-    path: /
-  xudp: true
-- name: 🇩🇪 德国 | DEU 4
-  server: hub.victoriamet.net
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+    path: /ws
+- name: US 🇺🇸 | @Raydikalx | E43AA5
+  server: 140.248.149.242
   port: 443
   type: vless
-  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   tls: true
-  alpn:
-  - http/1.1
-  servername: hub.victoriamet.net
+  udp: true
+  sni: piracy-android.video-streams.org
+  servername: piracy-android.video-streams.org
   client-fingerprint: chrome
   network: ws
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+    path: /ws
     headers:
-      Host: hub.victoriamet.net
+      Host: piracy-android.video-streams.org
+- type: vless
+  name: 🇧🇷_巴西_youtube@资源分享师_78
+  server: 151.243.137.69
+  port: 443
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+  flow: xtls-rprx-vision
   udp: true
+  tls: true
+  servername: www.ubuntu.com
+  sni: www.ubuntu.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+  _src: ZYFXS/资源分享师
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -4559,9 +4638,12 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
   - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
@@ -4571,281 +4653,296 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
-  - 🇨🇦CA_3|2.1MB/s
-  - 🇨🇦CA_4|1.8MB/s
-  - GB-SS-01
-  - '🇩🇪 德国 | DEU 17 #2'
-  - '🇺🇸 美国 | USA 7 #2'
-  - 🇳🇱 荷兰 | NLD
-  - SG-VLESS-02
-  - SG-VLESS-04
-  - US 🇺🇸 | @Raydikalx | 2DCEAC
-  - '🇨🇭 瑞士 | CHE #2'
+  - 🇭🇰HK_1|3.4MB/s
+  - 🇯🇵_日本_youtube@资源分享师_89
   - SG-VLESS-01
-  - US 🇺🇸 | @Raydikalx | C16935
-  - 美国 012
-  - 🇨🇦CA_1|2.5MB/s
-  - 🇺🇸_美国_youtube@资源分享师_59
-  - '🇩🇪 德国 | DEU 9 #2'
-  - US 🇺🇸 | @Raydikalx | 09DEF8
-  - 🇳🇱NL_20|1.7MB/s
-  - 🇳🇱NL_13|1.3MB/s
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_36|1.3MB/s
-  - ProxyPool | 🇺🇸 美国 | USA
-  - ProxyPool | 🇺🇸 美国 | USA 2
-  - 🇩🇪DE_11|3.9MB/s
-  - 🇺🇸US_16|1.2MB/s
-  - 🇵🇱 波兰 | POL
-  - 🇺🇸 美国 | USA 7
-  - 🇨🇦CA_5|1.6MB/s
-  - 🇺🇸 美国 | USA 2
-  - '🇳🇱 荷兰 | NLD 4 #2'
-  - 🇺🇸US_22|1.6MB/s
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - 🇪🇪EE_1|1.0MB/s
-  - '🇺🇸 美国 | USA 5 #2'
-  - HK-VLESS-01
-  - 🇺🇸 美国 | USA 3
+  - US 🇺🇸 | @Raydikalx | 0A2A0D
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇳🇱_荷兰_youtube@资源分享师_59
+  - 🇺🇸_美国_youtube@资源分享师_71
+  - 🇺🇸_美国_youtube@资源分享师_68
+  - '🇺🇸_美国_youtube@资源分享师_42 #2'
   - 🇺🇸_美国_youtube@资源分享师_42
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_17|1.1MB/s
-  - 🇺🇸US_3|2.7MB/s
-  - 🇺🇸 美国 | USA 5
-  - 🇳🇱NL_2|1.2MB/s
-  - '🇳🇱 荷兰 | NLD 3 #2'
-  - 🇨🇦CA_2|2.4MB/s
-  - 🇺🇸US_18|1.2MB/s
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸US_4|1.1MB/s
-  - EE 🇪🇪 | @Raydikalx | C90464
-  - SG-VLESS-03
+  - 🇧🇾_白俄罗斯_youtube@资源分享师_63
+  - 🇺🇸_美国_youtube@资源分享师_15
+  - US 🇺🇸 | @Raydikalx | 2DCEAC
+  - 🇺🇸_美国_youtube@资源分享师_56
+  - 美国 012
+  - 🇺🇸_美国_youtube@资源分享师_41
+  - US 🇺🇸 | @Raydikalx | FBD9C8
+  - 🇺🇸_美国_youtube@资源分享师_18
+  - 🇺🇸_美国_youtube@资源分享师_46
+  - 🇺🇸_美国_youtube@资源分享师_09
+  - '🇵🇱 波兰 | POL #2'
+  - 🇺🇸_美国_youtube@资源分享师_98
+  - '🇬🇧 英国 | GBR #2'
   - US 🇺🇸 | @Raydikalx | E43AA5
-  - 🇺🇸US_7|1.2MB/s
-  - 🇭🇰_香港_youtube@资源分享师_461
-  - 🇫🇷 法国 | FRA 3
-  - 🇫🇷FR_4|1.3MB/s
-  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇪🇪_爱沙尼亚_youtube@资源分享师_26
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 23CA37
+  - 🇸🇬_新加坡_youtube@资源分享师_97
+  - 🇧🇷_巴西_youtube@资源分享师_78
+  - 🇩🇪 德国 | DEU 14
+  - 🇺🇸_美国_youtube@资源分享师_54
+  - '🇮🇷 伊朗 | IRN #1'
+  - US 🇺🇸 | @Raydikalx | DFD483
+  - 🇰🇷_韩国_youtube@资源分享师_91
+  - SG-VLESS-04
+  - 🇨🇱_智利_youtube@资源分享师_82
+  - 🇺🇸US_16|1.2MB/s
+  - 🇭🇰_香港_youtube@资源分享师_21
+  - 🇺🇸 美国 | USA 11
+  - SG-VLESS-02
+  - 🇩🇪_德国_youtube@资源分享师_50
+  - 🇳🇱NL_8|1.2MB/s
+  - 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #8'
+  - '🇺🇸 美国 | USA #3'
+  - 🇺🇸_美国_youtube@资源分享师_04
+  - 🇵🇱PL_1|1.4MB/s
+  - 🇳🇱_荷兰_youtube@资源分享师_87
+  - 🇵🇱PL_5|1.6MB/s
+  - 🇲🇾_马来西亚_youtube@资源分享师_92
+  - 🇫🇷FR_4|1.2MB/s
   - 🇺🇸US_17|1.4MB/s
-  - 🇩🇪 德国 | DEU 4
-  - 🇫🇷 法国 | FRA 2
-  - 🇺🇸US_2|1.1MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇸🇪_瑞典_youtube@资源分享师_24
+  - '🇩🇪 德国 | DEU #7'
+  - 🇺🇸 美国 | USA 3
+  - 🇫🇷 法国 | FRA 3
+  - 🇳🇱NL_2|1.2MB/s
+  - 🇨🇦CA_1|2.5MB/s
+  - 🇺🇸US_22|1.6MB/s
+  - 🇺🇸 美国 | USA 18
+  - 🇫🇷 法国 | FRA
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸US_4|1.1MB/s
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: ☑️ 手动切换
   type: select
   proxies:
-  - 🇨🇦CA_3|2.1MB/s
-  - 🇨🇦CA_4|1.8MB/s
-  - GB-SS-01
-  - '🇩🇪 德国 | DEU 17 #2'
-  - '🇺🇸 美国 | USA 7 #2'
-  - 🇳🇱 荷兰 | NLD
-  - SG-VLESS-02
-  - SG-VLESS-04
-  - US 🇺🇸 | @Raydikalx | 2DCEAC
-  - '🇨🇭 瑞士 | CHE #2'
+  - 🇭🇰HK_1|3.4MB/s
+  - 🇯🇵_日本_youtube@资源分享师_89
   - SG-VLESS-01
-  - US 🇺🇸 | @Raydikalx | C16935
-  - 美国 012
-  - 🇨🇦CA_1|2.5MB/s
-  - 🇺🇸_美国_youtube@资源分享师_59
-  - '🇩🇪 德国 | DEU 9 #2'
-  - US 🇺🇸 | @Raydikalx | 09DEF8
-  - 🇳🇱NL_20|1.7MB/s
-  - 🇳🇱NL_13|1.3MB/s
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_36|1.3MB/s
-  - ProxyPool | 🇺🇸 美国 | USA
-  - ProxyPool | 🇺🇸 美国 | USA 2
-  - 🇩🇪DE_11|3.9MB/s
-  - 🇺🇸US_16|1.2MB/s
-  - 🇵🇱 波兰 | POL
-  - 🇺🇸 美国 | USA 7
-  - 🇨🇦CA_5|1.6MB/s
-  - 🇺🇸 美国 | USA 2
-  - '🇳🇱 荷兰 | NLD 4 #2'
-  - 🇺🇸US_22|1.6MB/s
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - 🇪🇪EE_1|1.0MB/s
-  - '🇺🇸 美国 | USA 5 #2'
-  - HK-VLESS-01
-  - 🇺🇸 美国 | USA 3
+  - US 🇺🇸 | @Raydikalx | 0A2A0D
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇳🇱_荷兰_youtube@资源分享师_59
+  - 🇺🇸_美国_youtube@资源分享师_71
+  - 🇺🇸_美国_youtube@资源分享师_68
+  - '🇺🇸_美国_youtube@资源分享师_42 #2'
   - 🇺🇸_美国_youtube@资源分享师_42
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_17|1.1MB/s
-  - 🇺🇸US_3|2.7MB/s
-  - 🇺🇸 美国 | USA 5
-  - 🇳🇱NL_2|1.2MB/s
-  - '🇳🇱 荷兰 | NLD 3 #2'
-  - 🇨🇦CA_2|2.4MB/s
-  - 🇺🇸US_18|1.2MB/s
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸US_4|1.1MB/s
-  - EE 🇪🇪 | @Raydikalx | C90464
-  - SG-VLESS-03
+  - 🇧🇾_白俄罗斯_youtube@资源分享师_63
+  - 🇺🇸_美国_youtube@资源分享师_15
+  - US 🇺🇸 | @Raydikalx | 2DCEAC
+  - 🇺🇸_美国_youtube@资源分享师_56
+  - 美国 012
+  - 🇺🇸_美国_youtube@资源分享师_41
+  - US 🇺🇸 | @Raydikalx | FBD9C8
+  - 🇺🇸_美国_youtube@资源分享师_18
+  - 🇺🇸_美国_youtube@资源分享师_46
+  - 🇺🇸_美国_youtube@资源分享师_09
+  - '🇵🇱 波兰 | POL #2'
+  - 🇺🇸_美国_youtube@资源分享师_98
+  - '🇬🇧 英国 | GBR #2'
   - US 🇺🇸 | @Raydikalx | E43AA5
-  - 🇺🇸US_7|1.2MB/s
-  - 🇭🇰_香港_youtube@资源分享师_461
-  - 🇫🇷 法国 | FRA 3
-  - 🇫🇷FR_4|1.3MB/s
-  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇪🇪_爱沙尼亚_youtube@资源分享师_26
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 23CA37
+  - 🇸🇬_新加坡_youtube@资源分享师_97
+  - 🇧🇷_巴西_youtube@资源分享师_78
+  - 🇩🇪 德国 | DEU 14
+  - 🇺🇸_美国_youtube@资源分享师_54
+  - '🇮🇷 伊朗 | IRN #1'
+  - US 🇺🇸 | @Raydikalx | DFD483
+  - 🇰🇷_韩国_youtube@资源分享师_91
+  - SG-VLESS-04
+  - 🇨🇱_智利_youtube@资源分享师_82
+  - 🇺🇸US_16|1.2MB/s
+  - 🇭🇰_香港_youtube@资源分享师_21
+  - 🇺🇸 美国 | USA 11
+  - SG-VLESS-02
+  - 🇩🇪_德国_youtube@资源分享师_50
+  - 🇳🇱NL_8|1.2MB/s
+  - 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #8'
+  - '🇺🇸 美国 | USA #3'
+  - 🇺🇸_美国_youtube@资源分享师_04
+  - 🇵🇱PL_1|1.4MB/s
+  - 🇳🇱_荷兰_youtube@资源分享师_87
+  - 🇵🇱PL_5|1.6MB/s
+  - 🇲🇾_马来西亚_youtube@资源分享师_92
+  - 🇫🇷FR_4|1.2MB/s
   - 🇺🇸US_17|1.4MB/s
-  - 🇩🇪 德国 | DEU 4
-  - 🇫🇷 法国 | FRA 2
-  - 🇺🇸US_2|1.1MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇸🇪_瑞典_youtube@资源分享师_24
+  - '🇩🇪 德国 | DEU #7'
+  - 🇺🇸 美国 | USA 3
+  - 🇫🇷 法国 | FRA 3
+  - 🇳🇱NL_2|1.2MB/s
+  - 🇨🇦CA_1|2.5MB/s
+  - 🇺🇸US_22|1.6MB/s
+  - 🇺🇸 美国 | USA 18
+  - 🇫🇷 法国 | FRA
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸US_4|1.1MB/s
 - name: ⚡ 高带宽节点
   type: url-test
   proxies:
-  - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
-  - 🇺🇸_美国_youtube@资源分享师_59
-  - 🇫🇷FR_4|1.3MB/s
-  - US 🇺🇸 | @Raydikalx | 2DCEAC
-  - US 🇺🇸 | @Raydikalx | C16935
-  - 🇺🇸US_3|2.7MB/s
-  - 🇨🇦CA_1|2.5MB/s
-  - 🇩🇪DE_11|3.9MB/s
-  - 🇺🇸US_2|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_56
+  - US 🇺🇸 | @Raydikalx | 0A2A0D
+  - 🇫🇷FR_4|1.2MB/s
   - 🇺🇸_美国_youtube@资源分享师_42
-  - 美国 012
+  - US 🇺🇸 | @Raydikalx | DFD483
+  - 🇺🇸_美国_youtube@资源分享师_54
+  - 🇺🇸_美国_youtube@资源分享师_15
+  - 🇫🇷 法国 | FRA 3
+  - 🇺🇸_美国_youtube@资源分享师_71
+  - 🇺🇸_美国_youtube@资源分享师_68
+  - '🇺🇸_美国_youtube@资源分享师_42 #2'
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 23CA37
+  - 🇺🇸_美国_youtube@资源分享师_41
+  - 🇫🇷 法国 | FRA
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇩🇪 德国 | DEU 14
+  - US 🇺🇸 | @Raydikalx | 2DCEAC
+  - 🇺🇸 美国 | USA 13
   - 🇺🇸US_4|1.1MB/s
-  - 🇳🇱NL_13|1.3MB/s
-  - 🇺🇸US_7|1.2MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - 🇳🇱NL_20|1.7MB/s
-  - '🇳🇱 荷兰 | NLD 4 #2'
+  - 🇺🇸 美国 | USA 11
   url: https://cp.cloudflare.com/generate_204
   interval: 600
   tolerance: 150
 - name: 🇭🇰 香港节点
   type: url-test
   proxies:
-  - HK-VLESS-01
-  - 🇭🇰_香港_youtube@资源分享师_461
+  - 🇭🇰HK_1|3.4MB/s
+  - 🇭🇰_香港_youtube@资源分享师_21
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇺🇸 美国节点
   type: url-test
   proxies:
-  - '🇺🇸 美国 | USA 7 #2'
-  - US 🇺🇸 | @Raydikalx | 2DCEAC
-  - US 🇺🇸 | @Raydikalx | C16935
-  - 美国 012
-  - 🇺🇸_美国_youtube@资源分享师_59
-  - US 🇺🇸 | @Raydikalx | 09DEF8
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_36|1.3MB/s
-  - ProxyPool | 🇺🇸 美国 | USA
-  - ProxyPool | 🇺🇸 美国 | USA 2
-  - 🇺🇸US_16|1.2MB/s
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 2
-  - 🇺🇸US_22|1.6MB/s
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - '🇺🇸 美国 | USA 5 #2'
-  - 🇺🇸 美国 | USA 3
+  - US 🇺🇸 | @Raydikalx | 0A2A0D
+  - 🇺🇸_美国_youtube@资源分享师_71
+  - 🇺🇸_美国_youtube@资源分享师_68
+  - '🇺🇸_美国_youtube@资源分享师_42 #2'
   - 🇺🇸_美国_youtube@资源分享师_42
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_17|1.1MB/s
-  - 🇺🇸US_3|2.7MB/s
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸US_18|1.2MB/s
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸US_4|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_15
+  - US 🇺🇸 | @Raydikalx | 2DCEAC
+  - 🇺🇸_美国_youtube@资源分享师_56
+  - 美国 012
+  - 🇺🇸_美国_youtube@资源分享师_41
+  - US 🇺🇸 | @Raydikalx | FBD9C8
+  - 🇺🇸_美国_youtube@资源分享师_18
+  - 🇺🇸_美国_youtube@资源分享师_46
+  - 🇺🇸_美国_youtube@资源分享师_09
+  - 🇺🇸_美国_youtube@资源分享师_98
   - US 🇺🇸 | @Raydikalx | E43AA5
-  - 🇺🇸US_7|1.2MB/s
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 23CA37
+  - 🇺🇸_美国_youtube@资源分享师_54
+  - US 🇺🇸 | @Raydikalx | DFD483
+  - 🇺🇸US_16|1.2MB/s
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #8'
+  - '🇺🇸 美国 | USA #3'
+  - 🇺🇸_美国_youtube@资源分享师_04
   - 🇺🇸US_17|1.4MB/s
-  - 🇺🇸US_2|1.1MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
+  - 🇺🇸 美国 | USA 3
+  - 🇺🇸US_22|1.6MB/s
+  - 🇺🇸 美国 | USA 18
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸US_4|1.1MB/s
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇯🇵 日本节点
+  type: url-test
+  proxies:
+  - 🇯🇵_日本_youtube@资源分享师_89
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇸🇬 新加坡节点
   type: url-test
   proxies:
-  - SG-VLESS-02
-  - SG-VLESS-04
   - SG-VLESS-01
-  - SG-VLESS-03
+  - 🇸🇬_新加坡_youtube@资源分享师_97
+  - SG-VLESS-04
+  - SG-VLESS-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇰🇷 韩国节点
+  type: url-test
+  proxies:
+  - 🇰🇷_韩国_youtube@资源分享师_91
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇬🇧 英国节点
   type: url-test
   proxies:
-  - GB-SS-01
-  - 🇬🇧_英国_youtube@资源分享师_74
+  - '🇬🇧 英国 | GBR #2'
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇩🇪 德国节点
   type: url-test
   proxies:
-  - '🇩🇪 德国 | DEU 17 #2'
-  - '🇩🇪 德国 | DEU 9 #2'
-  - 🇩🇪DE_11|3.9MB/s
-  - 🇩🇪 德国 | DEU 4
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪_德国_youtube@资源分享师_50
+  - '🇩🇪 德国 | DEU #7'
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇷🇺 俄罗斯节点
+  type: url-test
+  proxies:
+  - 🇧🇾_白俄罗斯_youtube@资源分享师_63
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇳🇱 荷兰节点
   type: url-test
   proxies:
-  - 🇳🇱 荷兰 | NLD
-  - 🇳🇱NL_20|1.7MB/s
-  - 🇳🇱NL_13|1.3MB/s
-  - '🇳🇱 荷兰 | NLD 4 #2'
-  - '🇳🇱 荷兰 | NLD #3'
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇳🇱_荷兰_youtube@资源分享师_59
+  - 🇳🇱NL_8|1.2MB/s
+  - 🇳🇱_荷兰_youtube@资源分享师_87
+  - 🇳🇱 荷兰 | NLD 6
   - 🇳🇱NL_2|1.2MB/s
-  - '🇳🇱 荷兰 | NLD 3 #2'
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇫🇷 法国节点
   type: url-test
   proxies:
+  - 🇫🇷FR_4|1.2MB/s
   - 🇫🇷 法国 | FRA 3
-  - 🇫🇷FR_4|1.3MB/s
-  - 🇫🇷 法国 | FRA 2
+  - 🇫🇷 法国 | FRA
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🇨🇦 加拿大节点
   type: url-test
   proxies:
-  - 🇨🇦CA_3|2.1MB/s
-  - 🇨🇦CA_4|1.8MB/s
   - 🇨🇦CA_1|2.5MB/s
-  - 🇨🇦CA_5|1.6MB/s
-  - 🇨🇦CA_2|2.4MB/s
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 🏳️ 其他地区
   type: url-test
   proxies:
-  - '🇨🇭 瑞士 | CHE #2'
-  - 🇵🇱 波兰 | POL
-  - 🇪🇪EE_1|1.0MB/s
-  - EE 🇪🇪 | @Raydikalx | C90464
+  - '🇵🇱 波兰 | POL #2'
+  - 🇪🇪_爱沙尼亚_youtube@资源分享师_26
+  - 🇧🇷_巴西_youtube@资源分享师_78
+  - '🇮🇷 伊朗 | IRN #1'
+  - 🇨🇱_智利_youtube@资源分享师_82
+  - 🇵🇱PL_1|1.4MB/s
+  - 🇵🇱PL_5|1.6MB/s
+  - 🇲🇾_马来西亚_youtube@资源分享师_92
+  - 🇸🇪_瑞典_youtube@资源分享师_24
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -4867,9 +4964,12 @@ proxy-groups:
   - 🚀 节点选择
   - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
   - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
@@ -4881,70 +4981,69 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - '🇩🇪 德国 | DEU 17 #2'
-  - '🇺🇸 美国 | USA 7 #2'
-  - 🇳🇱 荷兰 | NLD
-  - US 🇺🇸 | @Raydikalx | 2DCEAC
-  - US 🇺🇸 | @Raydikalx | C16935
-  - 🇺🇸_美国_youtube@资源分享师_59
-  - '🇩🇪 德国 | DEU 9 #2'
-  - US 🇺🇸 | @Raydikalx | 09DEF8
-  - 🇳🇱NL_20|1.7MB/s
-  - 🇳🇱NL_13|1.3MB/s
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸US_36|1.3MB/s
-  - ProxyPool | 🇺🇸 美国 | USA
-  - ProxyPool | 🇺🇸 美国 | USA 2
-  - 🇩🇪DE_11|3.9MB/s
-  - 🇺🇸US_16|1.2MB/s
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 2
-  - '🇳🇱 荷兰 | NLD 4 #2'
-  - 🇺🇸US_22|1.6MB/s
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - '🇺🇸 美国 | USA 5 #2'
-  - 🇺🇸 美国 | USA 3
+  - 🇯🇵_日本_youtube@资源分享师_89
+  - US 🇺🇸 | @Raydikalx | 0A2A0D
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇳🇱_荷兰_youtube@资源分享师_59
+  - 🇺🇸_美国_youtube@资源分享师_71
+  - 🇺🇸_美国_youtube@资源分享师_68
+  - '🇺🇸_美国_youtube@资源分享师_42 #2'
   - 🇺🇸_美国_youtube@资源分享师_42
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US_17|1.1MB/s
-  - 🇺🇸US_3|2.7MB/s
-  - 🇺🇸 美国 | USA 5
-  - 🇳🇱NL_2|1.2MB/s
-  - '🇳🇱 荷兰 | NLD 3 #2'
-  - 🇺🇸US_18|1.2MB/s
-  - 🇺🇸 美国 | USA 8
-  - 🇺🇸US_4|1.1MB/s
+  - 🇺🇸_美国_youtube@资源分享师_15
+  - US 🇺🇸 | @Raydikalx | 2DCEAC
+  - 🇺🇸_美国_youtube@资源分享师_56
+  - 🇺🇸_美国_youtube@资源分享师_41
+  - US 🇺🇸 | @Raydikalx | FBD9C8
+  - 🇺🇸_美国_youtube@资源分享师_18
+  - 🇺🇸_美国_youtube@资源分享师_46
+  - 🇺🇸_美国_youtube@资源分享师_09
+  - 🇺🇸_美国_youtube@资源分享师_98
+  - '🇬🇧 英国 | GBR #2'
   - US 🇺🇸 | @Raydikalx | E43AA5
-  - 🇺🇸US_7|1.2MB/s
-  - 🇫🇷 法国 | FRA 3
-  - 🇫🇷FR_4|1.3MB/s
-  - 🇬🇧_英国_youtube@资源分享师_74
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 23CA37
+  - 🇸🇬_新加坡_youtube@资源分享师_97
+  - 🇩🇪 德国 | DEU 14
+  - 🇺🇸_美国_youtube@资源分享师_54
+  - US 🇺🇸 | @Raydikalx | DFD483
+  - 🇺🇸US_16|1.2MB/s
+  - 🇺🇸 美国 | USA 11
+  - 🇩🇪_德国_youtube@资源分享师_50
+  - 🇳🇱NL_8|1.2MB/s
+  - 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #8'
+  - '🇺🇸 美国 | USA #3'
+  - 🇺🇸_美国_youtube@资源分享师_04
+  - 🇳🇱_荷兰_youtube@资源分享师_87
+  - 🇫🇷FR_4|1.2MB/s
   - 🇺🇸US_17|1.4MB/s
-  - 🇩🇪 德国 | DEU 4
-  - 🇫🇷 法国 | FRA 2
-  - 🇺🇸US_2|1.1MB/s
-  - ProxyPool | 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
-  - 🇨🇦CA_3|2.1MB/s
-  - 🇨🇦CA_4|1.8MB/s
-  - GB-SS-01
-  - SG-VLESS-02
-  - SG-VLESS-04
-  - '🇨🇭 瑞士 | CHE #2'
+  - 🇳🇱 荷兰 | NLD 6
+  - '🇩🇪 德国 | DEU #7'
+  - 🇺🇸 美国 | USA 3
+  - 🇫🇷 法国 | FRA 3
+  - 🇳🇱NL_2|1.2MB/s
+  - 🇺🇸US_22|1.6MB/s
+  - 🇺🇸 美国 | USA 18
+  - 🇫🇷 法国 | FRA
+  - 🇺🇸 美国 | USA 13
+  - 🇺🇸US_4|1.1MB/s
+  - 🇭🇰HK_1|3.4MB/s
   - SG-VLESS-01
+  - 🇧🇾_白俄罗斯_youtube@资源分享师_63
   - 美国 012
+  - '🇵🇱 波兰 | POL #2'
+  - 🇪🇪_爱沙尼亚_youtube@资源分享师_26
+  - 🇧🇷_巴西_youtube@资源分享师_78
+  - '🇮🇷 伊朗 | IRN #1'
+  - 🇰🇷_韩国_youtube@资源分享师_91
+  - SG-VLESS-04
+  - 🇨🇱_智利_youtube@资源分享师_82
+  - 🇭🇰_香港_youtube@资源分享师_21
+  - SG-VLESS-02
+  - 🇵🇱PL_1|1.4MB/s
+  - 🇵🇱PL_5|1.6MB/s
+  - 🇲🇾_马来西亚_youtube@资源分享师_92
+  - 🇸🇪_瑞典_youtube@资源分享师_24
   - 🇨🇦CA_1|2.5MB/s
-  - 🇵🇱 波兰 | POL
-  - 🇨🇦CA_5|1.6MB/s
-  - 🇪🇪EE_1|1.0MB/s
-  - HK-VLESS-01
-  - 🇨🇦CA_2|2.4MB/s
-  - EE 🇪🇪 | @Raydikalx | C90464
-  - SG-VLESS-03
-  - 🇭🇰_香港_youtube@资源分享师_461
 - name: 🔍 谷歌专线
   type: url-test
   url: https://www.google.com/generate_204
@@ -4958,9 +5057,12 @@ proxy-groups:
   - 🚀 节点选择
   - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
   - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
@@ -4975,9 +5077,12 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
   - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
@@ -4991,9 +5096,12 @@ proxy-groups:
   - ♻️ 自动选择
   - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
   - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
@@ -5021,9 +5129,12 @@ proxy-groups:
   - 🎯 全球直连
   - 🇭🇰 香港节点
   - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
   - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
   - 🇬🇧 英国节点
   - 🇩🇪 德国节点
+  - 🇷🇺 俄罗斯节点
   - 🇳🇱 荷兰节点
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
